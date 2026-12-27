@@ -1,0 +1,12 @@
+[package]
+name = "cahier-math"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+cahier-core.workspace = true
+serde_json.workspace = true
+ttf-parser.workspace = true
+harfrust.workspace = true
+unicode-segmentation.workspace = true

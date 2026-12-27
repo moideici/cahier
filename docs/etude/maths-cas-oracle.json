@@ -1,0 +1,1150 @@
+{
+ "source": "Word 16.0 16.0.20625 (fr-FR) via COM invisible, mode UnicodeMath, OMaths.Add + BuildUp puis Linearize puis BuildUp sur le même objet (aller_retour_stable)",
+ "date": "2026-12-27",
+ "notation_arbre": "nom OMML sans préfixe m: ; {propriétés} ; \"texte\" = run ; ctrlPr et mise en forme w: retirés",
+ "attention": "frappe = ce que l'utilisateur tape ; entree_word = après correction auto simulée (BuildUp ne la fait pas). La frappe progressive à l'espace n'est pas couverte.",
+ "cas": [
+  {
+   "id": "M001",
+   "categorie": "fraction",
+   "frappe": "a/b",
+   "entree_word": "a/b",
+   "arbre": "f(num(\"a\") den(\"b\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>a</m:t></m:r></m:num><m:den><m:r><m:t>b</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "a/b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M002",
+   "categorie": "fraction",
+   "frappe": "(a+b)/(c-d)",
+   "entree_word": "(a+b)/(c-d)",
+   "arbre": "f(num(\"a+b\") den(\"c-d\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>a+b</m:t></m:r></m:num><m:den><m:r><m:t>c-d</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "(a+b)/(c-d)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M003",
+   "categorie": "fraction",
+   "frappe": "((a+b))/c",
+   "entree_word": "((a+b))/c",
+   "arbre": "f(num(d(e(\"a+b\"))) den(\"c\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>a+b</m:t></m:r></m:e></m:d></m:num><m:den><m:r><m:t>c</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "((a+b))/c",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M004",
+   "categorie": "fraction",
+   "frappe": "1+a/b/c",
+   "entree_word": "1+a/b/c",
+   "arbre": "\"1+\" f(num(f(num(\"a\") den(\"b\"))) den(\"c\"))",
+   "omml": "<m:oMath><m:r><m:t>1+</m:t></m:r><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>a</m:t></m:r></m:num><m:den><m:r><m:t>b</m:t></m:r></m:den></m:f></m:num><m:den><m:r><m:t>c</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "1+(a/b)/c",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M005",
+   "categorie": "fraction",
+   "frappe": "ab/cd",
+   "entree_word": "ab/cd",
+   "arbre": "f(num(\"ab\") den(\"cd\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>ab</m:t></m:r></m:num><m:den><m:r><m:t>cd</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "ab/cd",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M006",
+   "categorie": "fraction",
+   "frappe": "a+b/c+d",
+   "entree_word": "a+b/c+d",
+   "arbre": "\"a+\" f(num(\"b\") den(\"c\")) \"+d\"",
+   "omml": "<m:oMath><m:r><m:t>a+</m:t></m:r><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>b</m:t></m:r></m:num><m:den><m:r><m:t>c</m:t></m:r></m:den></m:f><m:r><m:t>+d</m:t></m:r></m:oMath>",
+   "lineaire_word": "a+b/c+d",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M007",
+   "categorie": "fraction",
+   "frappe": "3,14/2",
+   "entree_word": "3,14/2",
+   "arbre": "f(num(\"3,14\") den(\"2\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>3,14</m:t></m:r></m:num><m:den><m:r><m:t>2</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "3,14/2",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M008",
+   "categorie": "fraction",
+   "frappe": "1/3.5",
+   "entree_word": "1/3.5",
+   "arbre": "f(num(\"1\") den(\"3.5\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>1</m:t></m:r></m:num><m:den><m:r><m:t>3.5</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "1/3.5",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M009",
+   "categorie": "fraction",
+   "frappe": "a\\sdiv b",
+   "entree_word": "a⁄b",
+   "arbre": "f{type=skw}(num(\"a\") den(\"b\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:type m:val=\"skw\" /><m:ctrlPr /></m:fPr><m:num><m:r><m:t>a</m:t></m:r></m:num><m:den><m:r><m:t>b</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "a⁄b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M010",
+   "categorie": "fraction",
+   "frappe": "a\\ldiv b",
+   "entree_word": "a∕b",
+   "arbre": "f{type=lin}(num(\"a\") den(\"b\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:type m:val=\"lin\" /><m:ctrlPr /></m:fPr><m:num><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:num><m:den><m:r><m:t>b</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "a∕b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M011",
+   "categorie": "fraction",
+   "frappe": "n\\atop k",
+   "entree_word": "n¦k",
+   "arbre": "f{type=noBar}(num(\"n\") den(\"k\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:type m:val=\"noBar\" /><m:ctrlPr /></m:fPr><m:num><m:r><m:t>n</m:t></m:r></m:num><m:den><m:r><m:t>k</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "n¦k",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M012",
+   "categorie": "fraction",
+   "frappe": "n\\choose k",
+   "entree_word": "n\\choose k",
+   "arbre": "\"n\\\\choose k\"",
+   "omml": "<m:oMath><m:r><m:t>n\\choose k</m:t></m:r></m:oMath>",
+   "lineaire_word": "n\\choose k",
+   "aller_retour_stable": true,
+   "note": "\\choose absent de la correction auto de ce Word : à proposer en extension (⒞ fonctionne, cf. M098)."
+  },
+  {
+   "id": "M013",
+   "categorie": "fraction",
+   "frappe": "x\\/y",
+   "entree_word": "x\\/y",
+   "arbre": "\"x\" r[lit]\"/\" \"y\"",
+   "omml": "<m:oMath><m:r><m:t>x</m:t></m:r><m:r><m:rPr><m:lit /></m:rPr><m:t>/</m:t></m:r><m:r><m:t>y</m:t></m:r></m:oMath>",
+   "lineaire_word": "x\\/y",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M014",
+   "categorie": "fraction",
+   "frappe": "\\partial y/\\partial x",
+   "entree_word": "∂y/∂x",
+   "arbre": "f(num(\"∂y\") den(\"∂x\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>∂y</m:t></m:r></m:num><m:den><m:r><m:t>∂x</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "∂y/∂x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M015",
+   "categorie": "script",
+   "frappe": "x^2",
+   "entree_word": "x^2",
+   "arbre": "sSup(e(\"x\") sup(\"2\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "x^2",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M016",
+   "categorie": "script",
+   "frappe": "x_i^2",
+   "entree_word": "x_i^2",
+   "arbre": "sSubSup(e(\"x\") sub(\"i\") sup(\"2\"))",
+   "omml": "<m:oMath><m:sSubSup><m:sSubSupPr><m:ctrlPr /></m:sSubSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>i</m:t></m:r></m:sub><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSubSup></m:oMath>",
+   "lineaire_word": "x_i^2",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M017",
+   "categorie": "script",
+   "frappe": "a^b^c",
+   "entree_word": "a^b^c",
+   "arbre": "sSup(e(\"a\") sup(sSup(e(\"b\") sup(\"c\"))))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sup><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sup><m:r><m:t>c</m:t></m:r></m:sup></m:sSup></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "a^(b^c )",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M018",
+   "categorie": "script",
+   "frappe": "a^(b_c)",
+   "entree_word": "a^(b_c)",
+   "arbre": "sSup(e(\"a\") sup(sSub(e(\"b\") sub(\"c\"))))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sup><m:sSub><m:sSubPr><m:ctrlPr /></m:sSubPr><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sub><m:r><m:t>c</m:t></m:r></m:sub></m:sSub></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "a^(b_c )",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M019",
+   "categorie": "script",
+   "frappe": "x^-1",
+   "entree_word": "x^-1",
+   "arbre": "sSup(e(\"x\") sup(\"-1\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sup><m:r><m:t>-1</m:t></m:r></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "x^(-1)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M020",
+   "categorie": "script",
+   "frappe": "2^(n+1)",
+   "entree_word": "2^(n+1)",
+   "arbre": "sSup(e(\"2\") sup(\"n+1\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>2</m:t></m:r></m:e><m:sup><m:r><m:t>n+1</m:t></m:r></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "2^(n+1)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M021",
+   "categorie": "script",
+   "frappe": "(x+1)^2",
+   "entree_word": "(x+1)^2",
+   "arbre": "sSup(e(d(e(\"x+1\"))) sup(\"2\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x+1</m:t></m:r></m:e></m:d></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "(x+1)^2",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M022",
+   "categorie": "script",
+   "frappe": "_2^4 He",
+   "entree_word": "_2^4 He",
+   "arbre": "sSubSup(e() sub(\"2\") sup(\"4\")) \"He\"",
+   "omml": "<m:oMath><m:sSubSup><m:sSubSupPr><m:ctrlPr /></m:sSubSupPr><m:e /><m:sub><m:r><m:t>2</m:t></m:r></m:sub><m:sup><m:r><m:t>4</m:t></m:r></m:sup></m:sSubSup><m:r><m:t>He</m:t></m:r></m:oMath>",
+   "lineaire_word": "〖_2^4〗He",
+   "aller_retour_stable": false,
+   "arbre_apres_retour": "sSubSup(e(\"〖\") sub(\"2\") sup(\"4\")) \"He\"",
+   "note": "Bizarrerie Word (base vide, aller-retour instable) : ne pas reproduire.",
+   "a_reproduire": false
+  },
+  {
+   "id": "M023",
+   "categorie": "script",
+   "frappe": "e^(-x^2/2)",
+   "entree_word": "e^(-x^2/2)",
+   "arbre": "sSup(e(\"e\") sup(\"-\" f(num(sSup(e(\"x\") sup(\"2\"))) den(\"2\"))))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>e</m:t></m:r></m:e><m:sup><m:r><m:t>-</m:t></m:r><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup></m:num><m:den><m:r><m:t>2</m:t></m:r></m:den></m:f></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "e^(-x^2/2)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M024",
+   "categorie": "script",
+   "frappe": "f'(x)",
+   "entree_word": "f'(x)",
+   "arbre": "sSup(e(\"f\") sup(\"'\")) d(e(\"x\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>f</m:t></m:r></m:e><m:sup><m:r><m:t>'</m:t></m:r></m:sup></m:sSup><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "f^' (x)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M025",
+   "categorie": "script",
+   "frappe": "x_(i,j)",
+   "entree_word": "x_(i,j)",
+   "arbre": "sSub(e(\"x\") sub(\"i,j\"))",
+   "omml": "<m:oMath><m:sSub><m:sSubPr><m:ctrlPr /></m:sSubPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sub><m:r><m:t>i,j</m:t></m:r></m:sub></m:sSub></m:oMath>",
+   "lineaire_word": "x_(i,j)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M026",
+   "categorie": "radical",
+   "frappe": "\\sqrt x",
+   "entree_word": "√x",
+   "arbre": "rad{degHide=1}(deg() e(\"x\"))",
+   "omml": "<m:oMath><m:rad><m:radPr><m:degHide m:val=\"1\" /><m:ctrlPr /></m:radPr><m:deg /><m:e><m:r><m:t>x</m:t></m:r></m:e></m:rad></m:oMath>",
+   "lineaire_word": "√x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M027",
+   "categorie": "radical",
+   "frappe": "\\sqrt(x+1)",
+   "entree_word": "√(x+1)",
+   "arbre": "rad{degHide=1}(deg() e(\"x+1\"))",
+   "omml": "<m:oMath><m:rad><m:radPr><m:degHide m:val=\"1\" /><m:ctrlPr /></m:radPr><m:deg /><m:e><m:r><m:t>x+1</m:t></m:r></m:e></m:rad></m:oMath>",
+   "lineaire_word": "√(x+1)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M028",
+   "categorie": "radical",
+   "frappe": "\\sqrt(3&x)",
+   "entree_word": "√(3&x)",
+   "arbre": "rad(deg(\"3\") e(\"x\"))",
+   "omml": "<m:oMath><m:rad><m:radPr><m:ctrlPr /></m:radPr><m:deg><m:r><m:t>3</m:t></m:r></m:deg><m:e><m:r><m:t>x</m:t></m:r></m:e></m:rad></m:oMath>",
+   "lineaire_word": "∛x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M029",
+   "categorie": "radical",
+   "frappe": "\\cbrt 8",
+   "entree_word": "∛8",
+   "arbre": "rad(deg(\"3\") e(\"8\"))",
+   "omml": "<m:oMath><m:rad><m:radPr><m:ctrlPr /></m:radPr><m:deg><m:r><m:t>3</m:t></m:r><m:ctrlPr /></m:deg><m:e><m:r><m:t>8</m:t></m:r></m:e></m:rad></m:oMath>",
+   "lineaire_word": "∛8",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M030",
+   "categorie": "radical",
+   "frappe": "x=(-b\\pm\\sqrt(b^2-4ac))/2a",
+   "entree_word": "x=(-b±√(b^2-4ac))/2a",
+   "arbre": "\"x=\" f(num(\"-b±\" rad{degHide=1}(deg() e(sSup(e(\"b\") sup(\"2\")) \"-4ac\"))) den(\"2a\"))",
+   "omml": "<m:oMath><m:r><m:t>x=</m:t></m:r><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>-b±</m:t></m:r><m:rad><m:radPr><m:degHide m:val=\"1\" /><m:ctrlPr /></m:radPr><m:deg /><m:e><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>b</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>-4ac</m:t></m:r></m:e></m:rad></m:num><m:den><m:r><m:t>2a</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "x=(-b±√(b^2-4ac))/2a",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M031",
+   "categorie": "nary",
+   "frappe": "\\sum_(k=0)^n k^2",
+   "entree_word": "∑_(k=0)^n k^2",
+   "arbre": "nary{chr=∑}(sub(\"k=0\") sup(\"n\") e(sSup(e(\"k\") sup(\"2\"))))",
+   "omml": "<m:oMath><m:nary><m:naryPr><m:chr m:val=\"∑\" /><m:ctrlPr /></m:naryPr><m:sub><m:r><m:t>k=0</m:t></m:r></m:sub><m:sup><m:r><m:t>n</m:t></m:r></m:sup><m:e><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>k</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup></m:e></m:nary></m:oMath>",
+   "lineaire_word": "∑_(k=0)^n▒k^2",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M032",
+   "categorie": "nary",
+   "frappe": "\\int_0^1 f(x)\\dd x",
+   "entree_word": "∫_0^1 f(x)ⅆx",
+   "arbre": "nary(sub(\"0\") sup(\"1\") e(\"f\" d(e(\"x\")) \"ⅆ\" \"x\"))",
+   "omml": "<m:oMath><m:nary><m:naryPr><m:ctrlPr /></m:naryPr><m:sub><m:r><m:t>0</m:t></m:r></m:sub><m:sup><m:r><m:t>1</m:t></m:r></m:sup><m:e><m:r><m:t>f</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d><m:r><m:t>ⅆ</m:t></m:r><m:r><m:t>x</m:t></m:r></m:e></m:nary></m:oMath>",
+   "lineaire_word": "∫_0^1▒f(x)ⅆx",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M033",
+   "categorie": "nary",
+   "frappe": "\\int_0^1\\of x^2 \\dd x",
+   "entree_word": "∫_0^1▒x^2 ⅆx",
+   "arbre": "nary(sub(\"0\") sup(\"1\") e(sSup(e(\"x\") sup(\"2\")) \"ⅆ\" \"x\"))",
+   "omml": "<m:oMath><m:nary><m:naryPr><m:ctrlPr /></m:naryPr><m:sub><m:r><m:t>0</m:t></m:r></m:sub><m:sup><m:r><m:t>1</m:t></m:r></m:sup><m:e><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>ⅆ</m:t></m:r><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e></m:nary></m:oMath>",
+   "lineaire_word": "∫_0^1▒〖x^2 ⅆx〗",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M034",
+   "categorie": "nary",
+   "frappe": "\\prod_(i=1)^n\\of i",
+   "entree_word": "∏_(i=1)^n▒i",
+   "arbre": "nary{chr=∏}(sub(\"i=1\") sup(\"n\") e(\"i\"))",
+   "omml": "<m:oMath><m:nary><m:naryPr><m:chr m:val=\"∏\" /><m:ctrlPr /></m:naryPr><m:sub><m:r><m:t>i=1</m:t></m:r></m:sub><m:sup><m:r><m:t>n</m:t></m:r></m:sup><m:e><m:r><m:t>i</m:t></m:r><m:ctrlPr /></m:e></m:nary></m:oMath>",
+   "lineaire_word": "∏_(i=1)^n▒i",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M035",
+   "categorie": "nary",
+   "frappe": "\\sum1_(i=1)^n\\of i",
+   "entree_word": "\\sum1_(i=1)^n▒i",
+   "arbre": "sSubSup(e(\"\\\\sum1\") sub(\"i=1\") sup(\"n\")) \"i\"",
+   "omml": "<m:oMath><m:sSubSup><m:sSubSupPr><m:ctrlPr /></m:sSubSupPr><m:e><m:r><m:t>\\sum1</m:t></m:r></m:e><m:sub><m:r><m:t>i=1</m:t></m:r></m:sub><m:sup><m:r><m:t>n</m:t></m:r></m:sup></m:sSubSup><m:r><m:t>i</m:t></m:r></m:oMath>",
+   "lineaire_word": "〖\\sum1〗_(i=1)^n i",
+   "aller_retour_stable": true,
+   "note": "\\sum1 n'est pas un mot-clé : le 1 (limites dessus-dessous) se tape après le symbole (cf. M105)."
+  },
+  {
+   "id": "M036",
+   "categorie": "function",
+   "frappe": "sin x",
+   "entree_word": "sin x",
+   "arbre": "func(fName(r[sty=p]\"sin\") e(\"x\"))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>sin</m:t></m:r></m:fName><m:e><m:r><m:t>x</m:t></m:r></m:e></m:func></m:oMath>",
+   "lineaire_word": "sin⁡x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M037",
+   "categorie": "function",
+   "frappe": "sin^2 x",
+   "entree_word": "sin^2 x",
+   "arbre": "func(fName(sSup(e(r[sty=p]\"sin\") sup(\"2\"))) e(\"x\"))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>sin</m:t></m:r><m:ctrlPr /></m:e><m:sup><m:r><m:t>2</m:t></m:r><m:ctrlPr /></m:sup></m:sSup><m:ctrlPr /></m:fName><m:e><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e></m:func></m:oMath>",
+   "lineaire_word": "sin^2⁡x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M038",
+   "categorie": "function",
+   "frappe": "cos(a+b)",
+   "entree_word": "cos(a+b)",
+   "arbre": "func(fName(r[sty=p]\"cos\") e(d(e(\"a+b\"))))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>cos</m:t></m:r></m:fName><m:e><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>a+b</m:t></m:r></m:e></m:d></m:e></m:func></m:oMath>",
+   "lineaire_word": "cos⁡(a+b)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M039",
+   "categorie": "function",
+   "frappe": "ln x/x",
+   "entree_word": "ln x/x",
+   "arbre": "f(num(func(fName(r[sty=p]\"ln\") e(\"x\"))) den(\"x\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>ln</m:t></m:r></m:fName><m:e><m:r><m:t>x</m:t></m:r></m:e></m:func></m:num><m:den><m:r><m:t>x</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "ln⁡x/x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M040",
+   "categorie": "function",
+   "frappe": "log_2 8",
+   "entree_word": "log_2 8",
+   "arbre": "func(fName(sSub(e(r[sty=p]\"log\") sub(\"2\"))) e(\"8\"))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:sSub><m:sSubPr><m:ctrlPr /></m:sSubPr><m:e><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>log</m:t></m:r><m:ctrlPr /></m:e><m:sub><m:r><m:t>2</m:t></m:r><m:ctrlPr /></m:sub></m:sSub><m:ctrlPr /></m:fName><m:e><m:r><m:t>8</m:t></m:r><m:ctrlPr /></m:e></m:func></m:oMath>",
+   "lineaire_word": "log_2⁡8",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M041",
+   "categorie": "function",
+   "frappe": "lim_(x\\to 0) sin x/x",
+   "entree_word": "lim_(x→0) sin x/x",
+   "arbre": "f(num(func(fName(limLow(e(r[sty=p]\"lim\") lim(\"x→0\"))) e(func(fName(r[sty=p]\"sin\") e(\"x\"))))) den(\"x\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:limLow><m:limLowPr><m:ctrlPr /></m:limLowPr><m:e><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>lim</m:t></m:r><m:ctrlPr /></m:e><m:lim><m:r><m:t>x→0</m:t></m:r><m:ctrlPr /></m:lim></m:limLow><m:ctrlPr /></m:fName><m:e><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>sin</m:t></m:r></m:fName><m:e><m:r><m:t>x</m:t></m:r></m:e></m:func><m:ctrlPr /></m:e></m:func></m:num><m:den><m:r><m:t>x</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "lim_(x→0)⁡sin⁡x /x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M042",
+   "categorie": "function",
+   "frappe": "lim┬(n\\to\\infty) u_n",
+   "entree_word": "lim┬(n→∞) u_n",
+   "arbre": "func(fName(limLow(e(r[sty=p]\"lim\") lim(\"n→∞\"))) e(sSub(e(\"u\") sub(\"n\"))))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:limLow><m:limLowPr><m:ctrlPr /></m:limLowPr><m:e><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>lim</m:t></m:r><m:ctrlPr /></m:e><m:lim><m:r><m:t>n→∞</m:t></m:r><m:ctrlPr /></m:lim></m:limLow><m:ctrlPr /></m:fName><m:e><m:sSub><m:sSubPr><m:ctrlPr /></m:sSubPr><m:e><m:r><m:t>u</m:t></m:r></m:e><m:sub><m:r><m:t>n</m:t></m:r></m:sub></m:sSub><m:ctrlPr /></m:e></m:func></m:oMath>",
+   "lineaire_word": "lim┬(n→∞)⁡〖u_n 〗",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M043",
+   "categorie": "function",
+   "frappe": "max_(x\\in I) f(x)",
+   "entree_word": "max_(x∈I) f(x)",
+   "arbre": "func(fName(limLow(e(r[sty=p]\"max\") lim(\"x\" \"∈\" \"I\"))) e(\"f\" d(e(\"x\"))))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:limLow><m:limLowPr><m:ctrlPr /></m:limLowPr><m:e><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>max</m:t></m:r><m:ctrlPr /></m:e><m:lim><m:r><m:t>x</m:t></m:r><m:r><m:t>∈</m:t></m:r><m:r><m:t>I</m:t></m:r><m:ctrlPr /></m:lim></m:limLow><m:ctrlPr /></m:fName><m:e><m:r><m:t>f</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d><m:ctrlPr /></m:e></m:func></m:oMath>",
+   "lineaire_word": "max_(x∈I)⁡f(x)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M044",
+   "categorie": "function",
+   "frappe": "f\\funcapply x",
+   "entree_word": "f⁡x",
+   "arbre": "func(fName(r[sty=p]\"f\") e(\"x\"))",
+   "omml": "<m:oMath><m:func><m:funcPr><m:ctrlPr /></m:funcPr><m:fName><m:r><m:rPr><m:sty m:val=\"p\" /></m:rPr><m:t>f</m:t></m:r><m:ctrlPr /></m:fName><m:e><m:r><m:t>x</m:t></m:r></m:e></m:func></m:oMath>",
+   "lineaire_word": "f⁡x",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M045",
+   "categorie": "delim",
+   "frappe": "(a+b)",
+   "entree_word": "(a+b)",
+   "arbre": "d(e(\"a+b\"))",
+   "omml": "<m:oMath><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>a+b</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "(a+b)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M046",
+   "categorie": "delim",
+   "frappe": "[0;1[",
+   "entree_word": "[0;1[",
+   "arbre": "\"[0;1[\"",
+   "omml": "<m:oMath><m:r><m:t>[0;1[</m:t></m:r></m:oMath>",
+   "lineaire_word": "[0;1[",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M047",
+   "categorie": "delim",
+   "frappe": "]-\\infty;0]",
+   "entree_word": "]-∞;0]",
+   "arbre": "\"]-∞;0]\"",
+   "omml": "<m:oMath><m:r><m:t>]-∞;0]</m:t></m:r></m:oMath>",
+   "lineaire_word": "]-∞;0]",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M048",
+   "categorie": "delim",
+   "frappe": "{x\\in\\doubleR\\mid x>0}",
+   "entree_word": "{x∈ℝ∣x>0}",
+   "arbre": "d{begChr={,sepChr=∣,endChr=}}(e(\"x\" r[scr=double-struck]\"∈R\") e(\"x>0\"))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"{\" /><m:sepChr m:val=\"∣\" /><m:endChr m:val=\"}\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r><m:r><m:rPr><m:scr m:val=\"double-struck\" /></m:rPr><m:t>∈R</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>x&gt;0</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "{x∈R∣x>0}",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M049",
+   "categorie": "delim",
+   "frappe": "|x|",
+   "entree_word": "|x|",
+   "arbre": "d{begChr=|,endChr=|}(e(\"x\"))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"|\" /><m:endChr m:val=\"|\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "|x|",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M050",
+   "categorie": "delim",
+   "frappe": "\\norm u\\norm",
+   "entree_word": "‖u‖",
+   "arbre": "d{begChr=‖,endChr=‖}(e(\"u\"))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"‖\" /><m:endChr m:val=\"‖\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>u</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "‖u‖",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M051",
+   "categorie": "delim",
+   "frappe": "\\lfloor x\\rfloor",
+   "entree_word": "⌊x⌋",
+   "arbre": "d{begChr=⌊,endChr=⌋}(e(\"x\"))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"⌊\" /><m:endChr m:val=\"⌋\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "⌊x⌋",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M052",
+   "categorie": "delim",
+   "frappe": "\\open(a+b\\close",
+   "entree_word": "├(a+b┤",
+   "arbre": "\"├\" \"(a+b\" \"┤\"",
+   "omml": "<m:oMath><m:r><m:t>├</m:t></m:r><m:r><m:t>(a+b</m:t></m:r><m:r><m:t>┤</m:t></m:r></m:oMath>",
+   "lineaire_word": "├(a+b┤",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M053",
+   "categorie": "delim",
+   "frappe": "\\langle u\\vbar v\\rangle",
+   "entree_word": "〈u│v〉",
+   "arbre": "d{begChr=⟨,endChr=⟩}(e(\"u\") e(\"v\"))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"⟨\" /><m:endChr m:val=\"⟩\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>u</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>v</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "⟨u│v⟩",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M054",
+   "categorie": "accent",
+   "frappe": "x\\hat",
+   "entree_word": "x̂",
+   "arbre": "acc(e(\"x\"))",
+   "omml": "<m:oMath><m:acc><m:accPr><m:ctrlPr /></m:accPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:acc></m:oMath>",
+   "lineaire_word": "x ̂",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M055",
+   "categorie": "accent",
+   "frappe": "x\\bar",
+   "entree_word": "x̅",
+   "arbre": "acc{chr=̅}(e(\"x\"))",
+   "omml": "<m:oMath><m:acc><m:accPr><m:chr m:val=\"̅\" /><m:ctrlPr /></m:accPr><m:e><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e></m:acc></m:oMath>",
+   "lineaire_word": "x ̅",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M056",
+   "categorie": "accent",
+   "frappe": "v\\vec",
+   "entree_word": "v⃗",
+   "arbre": "acc{chr=⃗}(e(\"v\"))",
+   "omml": "<m:oMath><m:acc><m:accPr><m:chr m:val=\"⃗\" /><m:ctrlPr /></m:accPr><m:e><m:r><m:t>v</m:t></m:r><m:ctrlPr /></m:e></m:acc></m:oMath>",
+   "lineaire_word": "v ⃗",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M057",
+   "categorie": "accent",
+   "frappe": "(AB)\\vec",
+   "entree_word": "(AB)⃗",
+   "arbre": "acc{chr=⃗}(e(\"AB\"))",
+   "omml": "<m:oMath><m:acc><m:accPr><m:chr m:val=\"⃗\" /><m:ctrlPr /></m:accPr><m:e><m:r><m:t>AB</m:t></m:r></m:e></m:acc></m:oMath>",
+   "lineaire_word": "(AB) ⃗",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M058",
+   "categorie": "accent",
+   "frappe": "x\\dot",
+   "entree_word": "ẋ",
+   "arbre": "acc{chr=̇}(e(\"x\"))",
+   "omml": "<m:oMath><m:acc><m:accPr><m:chr m:val=\"̇\" /><m:ctrlPr /></m:accPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:acc></m:oMath>",
+   "lineaire_word": "x ̇",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M059",
+   "categorie": "accent",
+   "frappe": "\\overbar(a+b)",
+   "entree_word": "¯(a+b)",
+   "arbre": "bar{pos=top}(e(\"a+b\"))",
+   "omml": "<m:oMath><m:bar><m:barPr><m:pos m:val=\"top\" /><m:ctrlPr /></m:barPr><m:e><m:r><m:t>a+b</m:t></m:r></m:e></m:bar></m:oMath>",
+   "lineaire_word": "¯(a+b)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M060",
+   "categorie": "accent",
+   "frappe": "\\overline z",
+   "entree_word": "¯z",
+   "arbre": "bar{pos=top}(e(\"z\"))",
+   "omml": "<m:oMath><m:bar><m:barPr><m:pos m:val=\"top\" /><m:ctrlPr /></m:barPr><m:e><m:r><m:t>z</m:t></m:r></m:e></m:bar></m:oMath>",
+   "lineaire_word": "¯z",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M061",
+   "categorie": "accent",
+   "frappe": "\\overbrace(1+2+3)^n",
+   "entree_word": "⏞(1+2+3)^n",
+   "arbre": "limUpp(e(groupChr{chr=⏞,pos=top,vertJc=bot}(e(\"1+2+3\"))) lim(\"n\"))",
+   "omml": "<m:oMath><m:limUpp><m:limUppPr><m:ctrlPr /></m:limUppPr><m:e><m:groupChr><m:groupChrPr><m:chr m:val=\"⏞\" /><m:pos m:val=\"top\" /><m:vertJc m:val=\"bot\" /><m:ctrlPr /></m:groupChrPr><m:e><m:r><m:t>1+2+3</m:t></m:r></m:e></m:groupChr></m:e><m:lim><m:r><m:t>n</m:t></m:r></m:lim></m:limUpp></m:oMath>",
+   "lineaire_word": "⏞(1+2+3)^n",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M062",
+   "categorie": "accent",
+   "frappe": "\\underbrace(a+b)_2",
+   "entree_word": "⏟(a+b)_2",
+   "arbre": "limLow(e(groupChr(e(\"a+b\"))) lim(\"2\"))",
+   "omml": "<m:oMath><m:limLow><m:limLowPr><m:ctrlPr /></m:limLowPr><m:e><m:groupChr><m:groupChrPr><m:ctrlPr /></m:groupChrPr><m:e><m:r><m:t>a+b</m:t></m:r></m:e></m:groupChr></m:e><m:lim><m:r><m:t>2</m:t></m:r></m:lim></m:limLow></m:oMath>",
+   "lineaire_word": "⏟(a+b)_2",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M063",
+   "categorie": "accent",
+   "frappe": "a\\above b",
+   "entree_word": "a┴b",
+   "arbre": "limUpp(e(\"a\") lim(\"b\"))",
+   "omml": "<m:oMath><m:limUpp><m:limUppPr><m:ctrlPr /></m:limUppPr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:lim><m:r><m:t>b</m:t></m:r></m:lim></m:limUpp></m:oMath>",
+   "lineaire_word": "a┴b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M064",
+   "categorie": "accent",
+   "frappe": "a\\below b",
+   "entree_word": "a┬b",
+   "arbre": "limLow(e(\"a\") lim(\"b\"))",
+   "omml": "<m:oMath><m:limLow><m:limLowPr><m:ctrlPr /></m:limLowPr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:lim><m:r><m:t>b</m:t></m:r></m:lim></m:limLow></m:oMath>",
+   "lineaire_word": "a┬b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M065",
+   "categorie": "matrix",
+   "frappe": "\\matrix(a&b@c&d)",
+   "entree_word": "■(a&b@c&d)",
+   "arbre": "m{mcs=mc:}(mr(e(\"a\") e(\"b\")) mr(e(\"c\") e(\"d\")))",
+   "omml": "<m:oMath><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>b</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:oMath>",
+   "lineaire_word": "■(a&b@c&d)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M066",
+   "categorie": "matrix",
+   "frappe": "(\\matrix(a&b@c&d))",
+   "entree_word": "(■(a&b@c&d))",
+   "arbre": "d(e(m{mcs=mc:}(mr(e(\"a\") e(\"b\")) mr(e(\"c\") e(\"d\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>b</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "(■(a&b@c&d))",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M067",
+   "categorie": "matrix",
+   "frappe": "\\pmatrix(a&b@c&d)",
+   "entree_word": "⒨(a&b@c&d)",
+   "arbre": "d(e(m{mcs=mc:}(mr(e(\"a\") e(\"b\")) mr(e(\"c\") e(\"d\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>b</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "⒨(a&b@c&d)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M068",
+   "categorie": "matrix",
+   "frappe": "\\bmatrix(1&0@0&1)",
+   "entree_word": "\\bmatrix(1&0@0&1)",
+   "arbre": "\"\\\\bmatrix\" d(e(\"1\" \"&\" \"0\" \"@\" \"0\" \"&\" \"1\"))",
+   "omml": "<m:oMath><m:r><m:t>\\bmatrix</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>1</m:t></m:r><m:r><m:t>&amp;</m:t></m:r><m:r><m:t>0</m:t></m:r><m:r><m:t>@</m:t></m:r><m:r><m:t>0</m:t></m:r><m:r><m:t>&amp;</m:t></m:r><m:r><m:t>1</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "\\bmatrix(1&0@0&1)",
+   "aller_retour_stable": true,
+   "note": "\\bmatrix absent de ce Word : extension Cahier (cible = arbre de M094)."
+  },
+  {
+   "id": "M069",
+   "categorie": "matrix",
+   "frappe": "\\vmatrix(a&b@c&d)",
+   "entree_word": "\\vmatrix(a&b@c&d)",
+   "arbre": "\"\\\\vmatrix\" d(e(\"a\" \"&\" \"b\" \"@\" \"c\" \"&\" \"d\"))",
+   "omml": "<m:oMath><m:r><m:t>\\vmatrix</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>a</m:t></m:r><m:r><m:t>&amp;</m:t></m:r><m:r><m:t>b</m:t></m:r><m:r><m:t>@</m:t></m:r><m:r><m:t>c</m:t></m:r><m:r><m:t>&amp;</m:t></m:r><m:r><m:t>d</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "\\vmatrix(a&b@c&d)",
+   "aller_retour_stable": true,
+   "note": "\\vmatrix absent de ce Word : extension Cahier (cible = arbre de M095)."
+  },
+  {
+   "id": "M070",
+   "categorie": "matrix",
+   "frappe": "(\\matrix(x@y@z))",
+   "entree_word": "(■(x@y@z))",
+   "arbre": "d(e(m{mcs=mc:}(mr(e(\"x\")) mr(e(\"y\")) mr(e(\"z\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"1\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>y</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>z</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "(■(x@y@z))",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M071",
+   "categorie": "system",
+   "frappe": "{\\eqarray(2x+y=3@x-y=0)\\close",
+   "entree_word": "{█(2x+y=3@x-y=0)┤",
+   "arbre": "d{begChr={,endChr=}(e(eqArr(e(\"2x+y=3\") e(\"x-y=0\"))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"\" /><m:ctrlPr /></m:dPr><m:e><m:eqArr><m:eqArrPr><m:ctrlPr /></m:eqArrPr><m:e><m:r><m:t>2x+y=3</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>x-y=0</m:t></m:r><m:ctrlPr /></m:e></m:eqArr><m:ctrlPr /></m:e></m:d></m:oMath>",
+   "lineaire_word": "{█(2x+y=3@x-y=0)┤",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M072",
+   "categorie": "system",
+   "frappe": "\\cases(x+y=1@x-y=2)",
+   "entree_word": "Ⓒ(x+y=1@x-y=2)",
+   "arbre": "d{begChr={,endChr=}(e(eqArr(e(\"x+y=1\") e(\"x-y=2\"))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"\" /><m:ctrlPr /></m:dPr><m:e><m:eqArr><m:eqArrPr><m:ctrlPr /></m:eqArrPr><m:e><m:r><m:t>x+y=1</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>x-y=2</m:t></m:r><m:ctrlPr /></m:e></m:eqArr></m:e></m:d></m:oMath>",
+   "lineaire_word": "Ⓒ(x+y=1@x-y=2)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M073",
+   "categorie": "system",
+   "frappe": "\\eqarray(a&=b+c@d+e&=f)",
+   "entree_word": "█(a&=b+c@d+e&=f)",
+   "arbre": "eqArr(e(\"a&=b+c\") e(\"d+e&=f\"))",
+   "omml": "<m:oMath><m:eqArr><m:eqArrPr><m:ctrlPr /></m:eqArrPr><m:e><m:r><m:t>a&amp;=b+c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d+e&amp;=f</m:t></m:r><m:ctrlPr /></m:e></m:eqArr></m:oMath>",
+   "lineaire_word": "█(a&=b+c@d+e&=f)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M074",
+   "categorie": "system",
+   "frappe": "f(x)={\\matrix(x&\"si \" x\\ge 0@-x&\"sinon\")\\close",
+   "entree_word": "f(x)={■(x&\"si \" x≥0@-x&\"sinon\")┤",
+   "arbre": "\"f\" d(e(\"x\")) \"=\" d{begChr={,endChr=}(e(m{mcs=mc:}(mr(e(\"x\") e(r[nor]\"si \" \"x≥0\")) mr(e(\"-x\") e(r[nor]\"sinon\")))))",
+   "omml": "<m:oMath><m:r><m:t>f</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d><m:r><m:t>=</m:t></m:r><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"\" /><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:rPr><m:nor /></m:rPr><m:t xml:space=\"preserve\">si </m:t></m:r><m:r><m:t>x≥0</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>-x</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:rPr><m:nor /></m:rPr><m:t>sinon</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m><m:ctrlPr /></m:e></m:d></m:oMath>",
+   "lineaire_word": "f(x)={■(x&\"si \" x≥0@-x&\"sinon\" )┤",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M075",
+   "categorie": "misc",
+   "frappe": "E=mc^2#(1)",
+   "entree_word": "E=mc^2#(1)",
+   "arbre": "eqArr{maxDist=1}(e(\"E=m\" sSup(e(\"c\") sup(\"2\")) \"#\" d(e(\"1\"))))",
+   "omml": "<m:oMath><m:eqArr><m:eqArrPr><m:maxDist m:val=\"1\" /><m:ctrlPr /></m:eqArrPr><m:e><m:r><m:t>E=m</m:t></m:r><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>c</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>#</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>1</m:t></m:r></m:e></m:d></m:e></m:eqArr></m:oMath>",
+   "lineaire_word": "█(E=mc^2#(1) )",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M076",
+   "categorie": "misc",
+   "frappe": "\\rect(a^2)",
+   "entree_word": "▭(a^2)",
+   "arbre": "borderBox(e(sSup(e(\"a\") sup(\"2\"))))",
+   "omml": "<m:oMath><m:borderBox><m:borderBoxPr><m:ctrlPr /></m:borderBoxPr><m:e><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>a</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup></m:e></m:borderBox></m:oMath>",
+   "lineaire_word": "▭(a^2 )",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M077",
+   "categorie": "misc",
+   "frappe": "\\box(a)",
+   "entree_word": "□(a)",
+   "arbre": "box{noBreak=0}(e(\"a\"))",
+   "omml": "<m:oMath><m:box><m:boxPr><m:noBreak m:val=\"0\" /><m:ctrlPr /></m:boxPr><m:e><m:r><m:t>a</m:t></m:r></m:e></m:box></m:oMath>",
+   "lineaire_word": "□a",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M078",
+   "categorie": "misc",
+   "frappe": "\\phantom(a)",
+   "entree_word": "⟡(a)",
+   "arbre": "phant{show=0}(e(\"a\"))",
+   "omml": "<m:oMath><m:phant><m:phantPr><m:show m:val=\"0\" /><m:ctrlPr /></m:phantPr><m:e><m:r><m:t>a</m:t></m:r></m:e></m:phant></m:oMath>",
+   "lineaire_word": "⟡a",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M079",
+   "categorie": "misc",
+   "frappe": "\"vitesse\"=\"distance\"/\"temps\"",
+   "entree_word": "\"vitesse\"=\"distance\"/\"temps\"",
+   "arbre": "r[nor]\"vitesse\" \"=\" f(num(r[nor]\"distance\") den(r[nor]\"temps\"))",
+   "omml": "<m:oMath><m:r><m:rPr><m:nor /></m:rPr><m:t>vitesse</m:t></m:r><m:r><m:t>=</m:t></m:r><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:rPr><m:nor /></m:rPr><m:t>distance</m:t></m:r></m:num><m:den><m:r><m:rPr><m:nor /></m:rPr><m:t>temps</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "\"vitesse\"=\"distance\" /\"temps\"",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M080",
+   "categorie": "misc",
+   "frappe": "a/=\"b\"",
+   "entree_word": "a/=\"b\"",
+   "arbre": "\"a≠\" r[nor]\"b\"",
+   "omml": "<m:oMath><m:r><m:t>a≠</m:t></m:r><m:r><m:rPr><m:nor /></m:rPr><m:t>b</m:t></m:r></m:oMath>",
+   "lineaire_word": "a≠\"b\"",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M081",
+   "categorie": "misc",
+   "frappe": "a/=b",
+   "entree_word": "a/=b",
+   "arbre": "\"a≠b\"",
+   "omml": "<m:oMath><m:r><m:t>a≠b</m:t></m:r></m:oMath>",
+   "lineaire_word": "a≠b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M082",
+   "categorie": "misc",
+   "frappe": "x<=y",
+   "entree_word": "x<=y",
+   "arbre": "\"x<=y\"",
+   "omml": "<m:oMath><m:r><m:t>x&lt;=y</m:t></m:r></m:oMath>",
+   "lineaire_word": "x<=y",
+   "aller_retour_stable": true,
+   "note": "<= n'est converti qu'à la frappe (correction auto), pas par BuildUp."
+  },
+  {
+   "id": "M083",
+   "categorie": "misc",
+   "frappe": "x->0",
+   "entree_word": "x->0",
+   "arbre": "\"x->0\"",
+   "omml": "<m:oMath><m:r><m:t>x-&gt;0</m:t></m:r></m:oMath>",
+   "lineaire_word": "x->0",
+   "aller_retour_stable": true,
+   "note": "Idem M082."
+  },
+  {
+   "id": "M084",
+   "categorie": "misc",
+   "frappe": "\\doubleR^n",
+   "entree_word": "ℝ^n",
+   "arbre": "sSup(e(r[scr=double-struck]\"R\") sup(\"n\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:rPr><m:scr m:val=\"double-struck\" /></m:rPr><m:t>R</m:t></m:r><m:ctrlPr /></m:e><m:sup><m:r><m:t>n</m:t></m:r></m:sup></m:sSup></m:oMath>",
+   "lineaire_word": "R^n",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M085",
+   "categorie": "misc",
+   "frappe": "n!/(k!(n-k)!)",
+   "entree_word": "n!/(k!(n-k)!)",
+   "arbre": "f(num(\"n!\") den(\"k!\" d(e(\"n-k\")) \"!\"))",
+   "omml": "<m:oMath><m:f><m:fPr><m:ctrlPr /></m:fPr><m:num><m:r><m:t>n!</m:t></m:r></m:num><m:den><m:r><m:t>k!</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>n-k</m:t></m:r></m:e></m:d><m:r><m:t>!</m:t></m:r></m:den></m:f></m:oMath>",
+   "lineaire_word": "n!/k!(n-k)!",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M086",
+   "categorie": "misc",
+   "frappe": "\\forall x\\in\\doubleR, x^2\\ge 0",
+   "entree_word": "∀x∈ℝ, x^2≥0",
+   "arbre": "\"∀\" \"x\" r[scr=double-struck]\"∈R\" \", \" sSup(e(\"x\") sup(\"2\")) \"≥0\"",
+   "omml": "<m:oMath><m:r><m:t>∀</m:t></m:r><m:r><m:t>x</m:t></m:r><m:r><m:rPr><m:scr m:val=\"double-struck\" /></m:rPr><m:t>∈R</m:t></m:r><m:r><m:t xml:space=\"preserve\">, </m:t></m:r><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>≥0</m:t></m:r></m:oMath>",
+   "lineaire_word": "∀x∈R, x^2≥0",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M087",
+   "categorie": "misc",
+   "frappe": "a*b",
+   "entree_word": "a*b",
+   "arbre": "\"a*b\"",
+   "omml": "<m:oMath><m:r><m:t>a*b</m:t></m:r></m:oMath>",
+   "lineaire_word": "a*b",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M088",
+   "categorie": "misc",
+   "frappe": "x^2+1=0",
+   "entree_word": "x^2+1=0",
+   "arbre": "sSup(e(\"x\") sup(\"2\")) \"+1=0\"",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>+1=0</m:t></m:r></m:oMath>",
+   "lineaire_word": "x^2+1=0",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M089",
+   "categorie": "operator-autocorrect",
+   "frappe": "x≤y",
+   "entree_word": "x≤y",
+   "arbre": "\"x≤y\"",
+   "omml": "<m:oMath><m:r><m:t>x≤y</m:t></m:r></m:oMath>",
+   "lineaire_word": "x≤y",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M090",
+   "categorie": "operator-autocorrect",
+   "frappe": "x→0",
+   "entree_word": "x→0",
+   "arbre": "\"x→0\"",
+   "omml": "<m:oMath><m:r><m:t>x→0</m:t></m:r></m:oMath>",
+   "lineaire_word": "x→0",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M091",
+   "categorie": "latex-en-mode-unicodemath",
+   "frappe": "\\frac{a}{b}",
+   "entree_word": "\\frac{a}{b}",
+   "arbre": "\"\\\\frac\" d{begChr={,endChr=}}(e(\"a\")) d{begChr={,endChr=}}(e(\"b\"))",
+   "omml": "<m:oMath><m:r><m:t>\\frac</m:t></m:r><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"}\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>a</m:t></m:r></m:e></m:d><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"}\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>b</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "\\frac{a}{b}",
+   "aller_retour_stable": true,
+   "note": "Mode UnicodeMath : la syntaxe LaTeX n'est pas interprétée."
+  },
+  {
+   "id": "M092",
+   "categorie": "latex-en-mode-unicodemath",
+   "frappe": "\\sqrt{x}",
+   "entree_word": "\\sqrt{x}",
+   "arbre": "\"\\\\sqrt\" d{begChr={,endChr=}}(e(\"x\"))",
+   "omml": "<m:oMath><m:r><m:t>\\sqrt</m:t></m:r><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"}\" /><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "\\sqrt{x}",
+   "aller_retour_stable": true,
+   "note": "Idem M091."
+  },
+  {
+   "id": "M093",
+   "categorie": "nontraduit",
+   "frappe": "\\alpha+1",
+   "entree_word": "\\alpha+1",
+   "arbre": "\"\\\\alpha+1\"",
+   "omml": "<m:oMath><m:r><m:t>\\alpha+1</m:t></m:r></m:oMath>",
+   "lineaire_word": "\\alpha+1",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M094",
+   "categorie": "matrix-caractere-utn",
+   "frappe": "ⓢ(1&0@0&1)",
+   "entree_word": "ⓢ(1&0@0&1)",
+   "arbre": "d{begChr=[,endChr=]}(e(m{mcs=mc:}(mr(e(\"1\") e(\"0\")) mr(e(\"0\") e(\"1\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"[\" /><m:endChr m:val=\"]\" /><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>1</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>0</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>0</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>1</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "ⓢ(1&0@0&1)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M095",
+   "categorie": "matrix-caractere-utn",
+   "frappe": "⒱(a&b@c&d)",
+   "entree_word": "⒱(a&b@c&d)",
+   "arbre": "d{begChr=|,endChr=|}(e(m{mcs=mc:}(mr(e(\"a\") e(\"b\")) mr(e(\"c\") e(\"d\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"|\" /><m:endChr m:val=\"|\" /><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>b</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "⒱(a&b@c&d)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M096",
+   "categorie": "matrix-caractere-utn",
+   "frappe": "Ⓢ(a&b@c&d)",
+   "entree_word": "Ⓢ(a&b@c&d)",
+   "arbre": "d{begChr={,endChr=}}(e(m{mcs=mc:}(mr(e(\"a\") e(\"b\")) mr(e(\"c\") e(\"d\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"{\" /><m:endChr m:val=\"}\" /><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>b</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "Ⓢ(a&b@c&d)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M097",
+   "categorie": "matrix-caractere-utn",
+   "frappe": "⒩(a&b@c&d)",
+   "entree_word": "⒩(a&b@c&d)",
+   "arbre": "d{begChr=‖,endChr=‖}(e(m{mcs=mc:}(mr(e(\"a\") e(\"b\")) mr(e(\"c\") e(\"d\")))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:begChr m:val=\"‖\" /><m:endChr m:val=\"‖\" /><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:r><m:t>a</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>b</m:t></m:r><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:r><m:t>c</m:t></m:r><m:ctrlPr /></m:e><m:e><m:r><m:t>d</m:t></m:r><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "⒩(a&b@c&d)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M098",
+   "categorie": "binomial-caractere-utn",
+   "frappe": "n⒞k",
+   "entree_word": "n⒞k",
+   "arbre": "d(e(f{type=noBar}(num(\"n\") den(\"k\"))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:f><m:fPr><m:type m:val=\"noBar\" /><m:ctrlPr /></m:fPr><m:num><m:r><m:t>n</m:t></m:r><m:ctrlPr /></m:num><m:den><m:r><m:t>k</m:t></m:r></m:den></m:f><m:ctrlPr /></m:e></m:d></m:oMath>",
+   "lineaire_word": "n⒞k",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M099",
+   "categorie": "intervalle",
+   "frappe": "├[0;1┤[",
+   "entree_word": "├[0;1┤[",
+   "arbre": "\"├\" \"[0;1\" \"┤\" \"[\"",
+   "omml": "<m:oMath><m:r><m:t>├</m:t></m:r><m:r><m:t>[0;1</m:t></m:r><m:r><m:t>┤</m:t></m:r><m:r><m:t>[</m:t></m:r></m:oMath>",
+   "lineaire_word": "├[0;1┤[",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M100",
+   "categorie": "intervalle",
+   "frappe": "├]-∞;0┤]",
+   "entree_word": "├]-∞;0┤]",
+   "arbre": "\"├\" \"]-∞;0\" \"┤\" \"]\"",
+   "omml": "<m:oMath><m:r><m:t>├</m:t></m:r><m:r><m:t>]-∞;0</m:t></m:r><m:r><m:t>┤</m:t></m:r><m:r><m:t>]</m:t></m:r></m:oMath>",
+   "lineaire_word": "├]-∞;0┤]",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M101",
+   "categorie": "intervalle",
+   "frappe": "[0;+∞[",
+   "entree_word": "[0;+∞[",
+   "arbre": "\"[0;+∞[\"",
+   "omml": "<m:oMath><m:r><m:t>[0;+∞[</m:t></m:r></m:oMath>",
+   "lineaire_word": "[0;+∞[",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M102",
+   "categorie": "intervalle",
+   "frappe": "〖[0;1[〗",
+   "entree_word": "〖[0;1[〗",
+   "arbre": "\"〖\" \"[0;1[\" \"〗\"",
+   "omml": "<m:oMath><m:r><m:t>〖</m:t></m:r><m:r><m:t>[0;1[</m:t></m:r><m:r><m:t>〗</m:t></m:r></m:oMath>",
+   "lineaire_word": "〖[0;1[〗",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M103",
+   "categorie": "prescript",
+   "frappe": "(_2^4)He",
+   "entree_word": "(_2^4)He",
+   "arbre": "sPre(sub(\"2\") sup(\"4\") e(\"H\")) \"e\"",
+   "omml": "<m:oMath><m:sPre><m:sPrePr><m:ctrlPr /></m:sPrePr><m:sub><m:r><m:t>2</m:t></m:r></m:sub><m:sup><m:r><m:t>4</m:t></m:r></m:sup><m:e><m:r><m:t>H</m:t></m:r></m:e></m:sPre><m:r><m:t>e</m:t></m:r></m:oMath>",
+   "lineaire_word": "(_2^4)He",
+   "aller_retour_stable": true,
+   "note": "Bizarrerie Word : seule la première lettre devient la base du préscript : ne pas reproduire.",
+   "a_reproduire": false
+  },
+  {
+   "id": "M104",
+   "categorie": "prescript",
+   "frappe": "_2^4▒He",
+   "entree_word": "_2^4▒He",
+   "arbre": "sSubSup(e() sub(\"2\") sup(\"4\")) \"He\"",
+   "omml": "<m:oMath><m:sSubSup><m:sSubSupPr><m:ctrlPr /></m:sSubSupPr><m:e /><m:sub><m:r><m:t>2</m:t></m:r></m:sub><m:sup><m:r><m:t>4</m:t></m:r></m:sup></m:sSubSup><m:r><m:t>He</m:t></m:r></m:oMath>",
+   "lineaire_word": "〖_2^4〗He",
+   "aller_retour_stable": false,
+   "arbre_apres_retour": "sSubSup(e(\"〖\") sub(\"2\") sup(\"4\")) \"He\"",
+   "note": "Bizarrerie Word (aller-retour instable) : ne pas reproduire.",
+   "a_reproduire": false
+  },
+  {
+   "id": "M105",
+   "categorie": "nary-limites",
+   "frappe": "∑1_(i=1)^n▒i",
+   "entree_word": "∑1_(i=1)^n▒i",
+   "arbre": "nary{chr=∑,limLoc=undOvr}(sub(\"i=1\") sup(\"n\") e(\"i\"))",
+   "omml": "<m:oMath><m:nary><m:naryPr><m:chr m:val=\"∑\" /><m:limLoc m:val=\"undOvr\" /><m:ctrlPr /></m:naryPr><m:sub><m:r><m:t>i=1</m:t></m:r></m:sub><m:sup><m:r><m:t>n</m:t></m:r></m:sup><m:e><m:r><m:t>i</m:t></m:r><m:ctrlPr /></m:e></m:nary></m:oMath>",
+   "lineaire_word": "∑_(i=1)^n▒i",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M106",
+   "categorie": "nary-limites",
+   "frappe": "∫_0^1▒〖x^2 ⅆx〗",
+   "entree_word": "∫_0^1▒〖x^2 ⅆx〗",
+   "arbre": "nary(sub(\"0\") sup(\"1\") e(sSup(e(\"x\") sup(\"2\")) \"ⅆ\" \"x\"))",
+   "omml": "<m:oMath><m:nary><m:naryPr><m:ctrlPr /></m:naryPr><m:sub><m:r><m:t>0</m:t></m:r></m:sub><m:sup><m:r><m:t>1</m:t></m:r></m:sup><m:e><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>ⅆ</m:t></m:r><m:r><m:t>x</m:t></m:r><m:ctrlPr /></m:e></m:nary></m:oMath>",
+   "lineaire_word": "∫_0^1▒〖x^2 ⅆx〗",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M107",
+   "categorie": "matrix-vide",
+   "frappe": "(■(&@&))",
+   "entree_word": "(■(&@&))",
+   "arbre": "d(e(m{mcs=mc:}(mr(e() e()) mr(e() e()))))",
+   "omml": "<m:oMath><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:m><m:mPr><m:mcs><m:mc><m:mcPr><m:count m:val=\"2\" /><m:mcJc m:val=\"center\" /></m:mcPr></m:mc></m:mcs><m:ctrlPr /></m:mPr><m:mr><m:e><m:ctrlPr /></m:e><m:e><m:ctrlPr /></m:e></m:mr><m:mr><m:e><m:ctrlPr /></m:e><m:e><m:ctrlPr /></m:e></m:mr></m:m></m:e></m:d></m:oMath>",
+   "lineaire_word": "(■(&@&))",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M108",
+   "categorie": "decimal-fr",
+   "frappe": "x=3,5",
+   "entree_word": "x=3,5",
+   "arbre": "\"x=3,5\"",
+   "omml": "<m:oMath><m:r><m:t>x=3,5</m:t></m:r></m:oMath>",
+   "lineaire_word": "x=3,5",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M109",
+   "categorie": "decimal-fr",
+   "frappe": "f(x,y)=(x;y)",
+   "entree_word": "f(x,y)=(x;y)",
+   "arbre": "\"f\" d(e(\"x,y\")) \"=\" d(e(\"x;y\"))",
+   "omml": "<m:oMath><m:r><m:t>f</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x,y</m:t></m:r></m:e></m:d><m:r><m:t>=</m:t></m:r><m:d><m:dPr><m:ctrlPr /></m:dPr><m:e><m:r><m:t>x;y</m:t></m:r></m:e></m:d></m:oMath>",
+   "lineaire_word": "f(x,y)=(x;y)",
+   "aller_retour_stable": true
+  },
+  {
+   "id": "M110",
+   "categorie": "unicode-scripts",
+   "frappe": "x²+y₁",
+   "entree_word": "x²+y₁",
+   "arbre": "sSup(e(\"x\") sup(\"2\")) \"+\" sSub(e(\"y\") sub(\"1\"))",
+   "omml": "<m:oMath><m:sSup><m:sSupPr><m:ctrlPr /></m:sSupPr><m:e><m:r><m:t>x</m:t></m:r></m:e><m:sup><m:r><m:t>2</m:t></m:r></m:sup></m:sSup><m:r><m:t>+</m:t></m:r><m:sSub><m:sSubPr><m:ctrlPr /></m:sSubPr><m:e><m:r><m:t>y</m:t></m:r></m:e><m:sub><m:r><m:t>1</m:t></m:r></m:sub></m:sSub></m:oMath>",
+   "lineaire_word": "x^2+y_1",
+   "aller_retour_stable": true
+  }
+ ],
+ "injection_omml": [
+  {
+   "nom": "nary",
+   "omml_injecte": "<m:nary><m:naryPr><m:chr m:val=\"∑\"/></m:naryPr><m:sub><m:r><m:t>k=0</m:t></m:r></m:sub><m:sup><m:r><m:t>n</m:t></m:r></m:sup><m:e><m:r><m:t>k</m:t></m:r></m:e></m:nary>",
+   "arbre_relu": "nary{chr=∑}(sub(\"k=0\") sup(\"n\") e(\"k\"))",
+   "lineaire_word": "∑_(k=0)^n▒k"
+  },
+  {
+   "nom": "sPre",
+   "omml_injecte": "<m:sPre><m:sub><m:r><m:t>2</m:t></m:r></m:sub><m:sup><m:r><m:t>4</m:t></m:r></m:sup><m:e><m:r><m:t>He</m:t></m:r></m:e></m:sPre>",
+   "arbre_relu": "sPre(sub(\"2\") sup(\"4\") e(\"He\"))",
+   "lineaire_word": "(_2^4)He"
+  },
+  {
+   "nom": "intervalle",
+   "omml_injecte": "<m:d><m:dPr><m:begChr m:val=\"[\"/><m:sepChr m:val=\";\"/><m:endChr m:val=\"[\"/></m:dPr><m:e><m:r><m:t>0</m:t></m:r></m:e><m:e><m:r><m:t>1</m:t></m:r></m:e></m:d>",
+   "arbre_relu": "d{begChr=[,sepChr=;,endChr=[}(e(\"0\") e(\"1\"))",
+   "lineaire_word": "[0ⓜ;1┤["
+  },
+  {
+   "nom": "bmatrix",
+   "omml_injecte": "<m:d><m:dPr><m:begChr m:val=\"[\"/><m:endChr m:val=\"]\"/></m:dPr><m:e><m:m><m:mr><m:e><m:r><m:t>1</m:t></m:r></m:e><m:e><m:r><m:t>0</m:t></m:r></m:e></m:mr></m:m></m:e></m:d>",
+   "arbre_relu": "d{begChr=[,endChr=]}(e(m{mcs=mc:}(mr(e(\"1\") e(\"0\")))))",
+   "lineaire_word": "[■(1&0)]"
+  }
+ ]
+}

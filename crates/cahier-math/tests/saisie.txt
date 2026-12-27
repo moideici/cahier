@@ -1,0 +1,187 @@
+a/b 	f(num("a") den("b"))
+1/2 	f(num("1") den("2"))
+(a+b)/(c-d) 	f(num("a+b") den("c-d"))
+((a+b))/c 	f(num(d(e("a+b"))) den("c"))
+a/b/c 	f(num(f(num("a") den("b"))) den("c"))
+ab/cd 	f(num("ab") den("cd"))
+1+a/b+	"1+" f(num("a") den("b")) "+"
+3,5/2 	f(num("3,5") den("2"))
+2/3+1/4 	f(num("2") den("3")) "+" f(num("1") den("4"))
+(x+1)/(x-1)=	f(num("x+1") den("x-1")) "="
+-b/2a 	"-" f(num("b") den("2a"))
+1/x^2 	f(num("1") den(sSup(e("x") sup("2"))))
+x/(x^2+1) 	f(num("x") den(sSup(e("x") sup("2")) "+1"))
+(1/2)^n 	sSup(e(d(e(f(num("1") den("2"))))) sup("n"))
+1/(1+1/x) 	f(num("1") den("1+" f(num("1") den("x"))))
+Δ=b^2-4ac 	"Δ=" sSup(e("b") sup("2")) "-4ac "
+\Delta =b^2-4ac 	"Δ=" sSup(e("b") sup("2")) "-4ac "
+x=(-b\pm \sqrt (b^2-4ac))/2a 	"x=" f(num("-b±" rad{degHide=1}(deg() e(sSup(e("b") sup("2")) "-4ac"))) den("2a"))
+x_1=(-b-\sqrt \Delta  )/2a 	sSub(e("x") sub("1")) "=" f(num("-b-" rad{degHide=1}(deg() e("Δ"))) den("2a"))
+x_2=(-b+√Δ)/2a 	sSub(e("x") sub("2")) "=" f(num("-b+" rad{degHide=1}(deg() e("Δ"))) den("2a"))
+x^2 	sSup(e("x") sup("2"))
+x^2+1=0 	sSup(e("x") sup("2")) "+1=0 "
+ax^2+bx+c=0 	"a" sSup(e("x") sup("2")) "+bx+c=0 "
+(x+1)^2 	sSup(e(d(e("x+1"))) sup("2"))
+(a+b)^2=a^2+2ab+b^2 	sSup(e(d(e("a+b"))) sup("2")) "=" sSup(e("a") sup("2")) "+2ab+" sSup(e("b") sup("2"))
+x^-1 	sSup(e("x") sup("-1"))
+2^(n+1) 	sSup(e("2") sup("n+1"))
+e^x 	sSup(e("e") sup("x"))
+e^(-x) 	sSup(e("e") sup("-x"))
+e^(2x+1) 	sSup(e("e") sup("2x+1"))
+e^(-x^2/2) 	sSup(e("e") sup("-" f(num(sSup(e("x") sup("2"))) den("2"))))
+a^b^c 	sSup(e("a") sup(sSup(e("b") sup("c"))))
+10^-3 	sSup(e("10") sup("-3"))
+3\times 10^8 	"3×" sSup(e("10") sup("8"))
+u_n 	sSub(e("u") sub("n"))
+u_(n+1)=u_n+r 	sSub(e("u") sub("n+1")) "=" sSub(e("u") sub("n")) "+r "
+u_n=u_0+nr 	sSub(e("u") sub("n")) "=" sSub(e("u") sub("0")) "+nr "
+v_n=v_0\times q^n 	sSub(e("v") sub("n")) "=" sSub(e("v") sub("0")) "×" sSup(e("q") sup("n"))
+x_i^2 	sSubSup(e("x") sub("i") sup("2"))
+x_(i,j) 	sSub(e("x") sub("i,j"))
+a_1,a_2,a_3 	sSub(e("a") sub("1")) "," sSub(e("a") sub("2")) "," sSub(e("a") sub("3"))
+f(x)=2x+1 	"f" d(e("x")) "=2x+1 "
+f(x)=x^3-3x+2 	"f" d(e("x")) "=" sSup(e("x") sup("3")) "-3x+2 "
+f'(x)=3x^2-3 	sSup(e("f") sup("'")) d(e("x")) "=3" sSup(e("x") sup("2")) "-3 "
+f''(x)=6x 	sSup(e("f") sup("''")) d(e("x")) "=6x "
+g(x)=(2x+1)/(x-3) 	"g" d(e("x")) "=" f(num("2x+1") den("x-3"))
+f(x)=\sqrt (x+1) 	"f" d(e("x")) "=" rad{degHide=1}(deg() e("x+1"))
+\sqrt 2 	rad{degHide=1}(deg() e("2"))
+\sqrt (x^2+y^2) 	rad{degHide=1}(deg() e(sSup(e("x") sup("2")) "+" sSup(e("y") sup("2"))))
+\sqrt (3&x) 	rad(deg("3") e("x"))
+\cbrt 8 	rad(deg("3") e("8"))
+1/\sqrt 2 	f(num("1") den(rad{degHide=1}(deg() e("2"))))
+\sqrt 2 /2 	f(num(rad{degHide=1}(deg() e("2"))) den("2"))
+\sqrt (a^2+b^2) =c 	rad{degHide=1}(deg() e(sSup(e("a") sup("2")) "+" sSup(e("b") sup("2")))) "=c "
+|x| 	d{begChr=|,endChr=|}(e("x"))
+|x-2|<=3 	d{begChr=|,endChr=|}(e("x-2")) "≤3 "
+||u|| 	d{begChr=‖,endChr=‖}(e("u"))
+\norm u\norm  	d{begChr=‖,endChr=‖}(e("u"))
+d=\sqrt ((x_B-x_A)^2+(y_B-y_A)^2) 	"d=" rad{degHide=1}(deg() e(sSup(e(d(e(sSub(e("x") sub("B")) "-" sSub(e("x") sub("A"))))) sup("2")) "+" sSup(e(d(e(sSub(e("y") sub("B")) "-" sSub(e("y") sub("A"))))) sup("2"))))
+x\in \doubleR  	"x∈" r[scr=double-struck]"R" " "
+x\in \doubleN ^* 	"x∈" sSup(e(r[scr=double-struck]"N") sup("*"))
+x\notin \doubleQ  	"x∉" r[scr=double-struck]"Q" " "
+\forall x\in \doubleR , x^2>=0 	"∀x∈" r[scr=double-struck]"R" ", " sSup(e("x") sup("2")) "≥0 "
+\exists n\in \doubleN  	"∃n∈" r[scr=double-struck]"N" " "
+A\cup B 	"A∪B "
+A\cap B=\emptyset  	"A∩B=∅ "
+[0;1] 	d{begChr=[,endChr=]}(e("0;1"))
+[0;1[ 	"[0;1[ "
+]0;+\infty [ 	"]0;+∞[ "
+]-\infty ;2]	"]-∞;2]"
+x\in [-1;1] 	"x∈" d{begChr=[,endChr=]}(e("-1;1"))
+P(A)=0,5 	"P" d(e("A")) "=0,5 "
+P(A\cup B)=P(A)+P(B)-P(A\cap B) 	"P" d(e("A∪B")) "=P" d(e("A")) "+P" d(e("B")) "-P" d(e("A∩B"))
+P_A (B)=(P(A\cap B))/(P(A)) 	sSub(e("P") sub("A")) d(e("B")) "=" f(num("P" d(e("A∩B"))) den("P" d(e("A"))))
+E(X)=np 	"E" d(e("X")) "=np "
+V(X)=np(1-p) 	"V" d(e("X")) "=np" d(e("1-p"))
+\sigma (X)=\sqrt (V(X)) 	"σ" d(e("X")) "=" rad{degHide=1}(deg() e("V" d(e("X"))))
+(n\choose k) 	d(e(f{type=noBar}(num("n") den("k"))))
+n!/(k!(n-k)!) 	f(num("n!") den("k!" d(e("n-k")) "!"))
+C_n^k 	sSubSup(e("C") sub("n") sup("k"))
+p^k (1-p)^(n-k) 	sSup(e("p") sup("k")) sSup(e(d(e("1-p"))) sup("n-k"))
+\sum _(k=0)^n k^2 	nary{chr=∑}(sub("k=0") sup("n") e(sSup(e("k") sup("2"))))
+\sum _(k=1)^n k =(n(n+1))/2 	nary{chr=∑}(sub("k=1") sup("n") e("k")) "=" f(num("n" d(e("n+1"))) den("2"))
+\prod _(i=1)^n i 	nary{chr=∏}(sub("i=1") sup("n") e("i"))
+\int _0^1 x^2 \dd x 	nary(sub("0") sup("1") e(sSup(e("x") sup("2")) "ⅆx"))
+\int _a^b f(x)\dd x 	nary(sub("a") sup("b") e("f" d(e("x")) "ⅆx"))
+\int f(x)\dd x 	nary(e("f" d(e("x")) "ⅆx"))
+F(b)-F(a)=\int _a^b f(x)\dd x 	"F" d(e("b")) "-F" d(e("a")) "=" nary(sub("a") sup("b") e("f" d(e("x")) "ⅆx"))
+lim_(x\to 0) 	func(fName(limLow(e(r[sty=p]"lim") lim("x→0"))) e())
+lim_(x\to 0) sin x/x 	func(fName(limLow(e(r[sty=p]"lim") lim("x→0"))) e(func(fName(r[sty=p]"sin") e(f(num("x") den("x"))))))
+lim_(n\to +\infty ) u_n 	func(fName(limLow(e(r[sty=p]"lim") lim("n→+∞"))) e(sSub(e("u") sub("n"))))
+lim┬(x\to +\infty ) f(x) 	func(fName(limLow(e(r[sty=p]"lim") lim("x→+∞"))) e("f" d(e("x"))))
+max_(x\in I) f(x) 	func(fName(limLow(e(r[sty=p]"max") lim("x∈I"))) e("f" d(e("x"))))
+sin x 	func(fName(r[sty=p]"sin") e("x"))
+cos x 	func(fName(r[sty=p]"cos") e("x"))
+tan x 	func(fName(r[sty=p]"tan") e("x"))
+sin(x) 	func(fName(r[sty=p]"sin") e(d(e("x"))))
+cos(a+b) =cos a cos b -sin a sin b 	func(fName(r[sty=p]"cos") e(d(e("a+b")))) "=" func(fName(r[sty=p]"cos") e("a")) func(fName(r[sty=p]"cos") e("b")) "-" func(fName(r[sty=p]"sin") e("a")) func(fName(r[sty=p]"sin") e("b"))
+sin^2 x +cos^2 x =1 	func(fName(sSup(e(r[sty=p]"sin") sup("2"))) e("x")) "+" func(fName(sSup(e(r[sty=p]"cos") sup("2"))) e("x")) "=1 "
+ln x 	func(fName(r[sty=p]"ln") e("x"))
+ln(ab)=ln a +ln b 	func(fName(r[sty=p]"ln") e(d(e("ab")))) "=" func(fName(r[sty=p]"ln") e("a")) "+" func(fName(r[sty=p]"ln") e("b"))
+ln(x/y) 	func(fName(r[sty=p]"ln") e(d(e(f(num("x") den("y"))))))
+log x 	func(fName(r[sty=p]"log") e("x"))
+log_2 8 =3 	func(fName(sSub(e(r[sty=p]"log") sub("2"))) e("8")) "=3 "
+log_10 (x) 	func(fName(sSub(e(r[sty=p]"log") sub("10"))) e(d(e("x"))))
+exp(x) 	func(fName(r[sty=p]"exp") e(d(e("x"))))
+arcsin x 	func(fName(r[sty=p]"arcsin") e("x"))
+e^(ln x )=x 	sSup(e("e") sup(func(fName(r[sty=p]"ln") e("x")))) "=x "
+tan x =sin x /cos x 	func(fName(r[sty=p]"tan") e("x")) "=" f(num(func(fName(r[sty=p]"sin") e("x"))) den(func(fName(r[sty=p]"cos") e("x"))))
+(sin x)/x 	f(num(func(fName(r[sty=p]"sin") e("x"))) den("x"))
+cos (\pi /3)=1/2 	func(fName(r[sty=p]"cos") e(d(e(f(num("π") den("3")))))) "=" f(num("1") den("2"))
+sin (\pi /2)=1 	func(fName(r[sty=p]"sin") e(d(e(f(num("π") den("2")))))) "=1 "
+\alpha +\beta +\gamma =\pi  	"α+β+γ=π "
+\theta \in [0;2\pi ] 	"θ∈" d{begChr=[,endChr=]}(e("0;2π"))
+\lambda =c/f 	"λ=" f(num("c") den("f"))
+\omega =2\pi f 	"ω=2πf "
+T=2\pi \sqrt (L/g) 	"T=2π" rad{degHide=1}(deg() e(f(num("L") den("g"))))
+F=G (m_A m_B)/d^2 	"F=G " f(num(sSub(e("m") sub("A")) sSub(e("m") sub("B"))) den(sSup(e("d") sup("2"))))
+E_c=1/2 mv^2 	sSub(e("E") sub("c")) "=" f(num("1") den("2")) "m" sSup(e("v") sup("2"))
+E=mc^2 	"E=m" sSup(e("c") sup("2"))
+v=(\Delta x)/(\Delta t) 	"v=" f(num("Δx") den("Δt"))
+P=UI 	"P=UI "
+U=RI 	"U=RI "
+n=m/M 	"n=" f(num("m") den("M"))
+c=n/V 	"c=" f(num("n") den("V"))
+pH=-log [H_3 O^+] 	"pH=-" func(fName(r[sty=p]"log") e(d{begChr=[,endChr=]}(e(sSub(e("H") sub("3")) sSup(e("O") sup("+"))))))
+PV=nRT 	"PV=nRT "
+E=h\nu  	"E=hν "
+u\vec  	acc{chr=⃗}(e("u"))
+AB\vec  	"A" acc{chr=⃗}(e("B"))
+(AB)\vec  	acc{chr=⃗}(e("AB"))
+u\vec +v\vec =w\vec  	acc{chr=⃗}(e("u")) "+" acc{chr=⃗}(e("v")) "=" acc{chr=⃗}(e("w"))
+(AB)\vec +(BC)\vec =(AC)\vec  	acc{chr=⃗}(e("AB")) "+" acc{chr=⃗}(e("BC")) "=" acc{chr=⃗}(e("AC"))
+||u\vec ||=\sqrt (x^2+y^2) 	d{begChr=‖,endChr=‖}(e(acc{chr=⃗}(e("u")))) "=" rad{degHide=1}(deg() e(sSup(e("x") sup("2")) "+" sSup(e("y") sup("2"))))
+u\vec \cdot v\vec =0 	acc{chr=⃗}(e("u")) "⋅" acc{chr=⃗}(e("v")) "=0 "
+x\bar  	acc{chr=̅}(e("x"))
+\overbar (AB) 	bar{pos=top}(e("AB"))
+\overline z 	bar{pos=top}(e("z"))
+z\bar  z 	acc{chr=̅}(e("z")) "z "
+x\hat  	acc(e("x"))
+x\dot  	acc{chr=̇}(e("x"))
+x\ddot  	acc{chr=̈}(e("x"))
+x\tilde  	acc{chr=̃}(e("x"))
+(ABC)\hat  	acc(e("ABC"))
+x->0 	"x→0 "
+x<=y 	"x≤y "
+x>=y 	"x≥y "
+x/=0 	"x≠0 "
+a~=b 	"a≅b "
+A=>B 	"A=>B "
+\Rightarrow  	"⇒ "
+x\approx 3,14 	"x≈3,14 "
+a\equiv b 	"a≡b "
+f:x\mapsto x^2 	"f:x↦" sSup(e("x") sup("2"))
+f\circ g 	"f∘g "
+a\perp b 	"a⊥b "
+(d)\parallel (d') 	d(e("d")) "∥" d(e(sSup(e("d") sup("'"))))
+90\degree  	"90° "
+100\times (1+t/100) 	"100×" d(e("1+" f(num("t") den("100"))))
+\matrix (a&b@c&d) 	m(mr(e("a") e("b")) mr(e("c") e("d")))
+(\matrix (a&b@c&d)) 	d(e(m(mr(e("a") e("b")) mr(e("c") e("d")))))
+\pmatrix (1&0@0&1) 	d(e(m(mr(e("1") e("0")) mr(e("0") e("1")))))
+\bmatrix (1&2@3&4) 	d{begChr=[,endChr=]}(e(m(mr(e("1") e("2")) mr(e("3") e("4")))))
+\vmatrix (a&b@c&d) 	d{begChr=|,endChr=|}(e(m(mr(e("a") e("b")) mr(e("c") e("d")))))
+(\matrix (x@y@z)) 	d(e(m(mr(e("x")) mr(e("y")) mr(e("z")))))
+\cases (x+y=1@x-y=2) 	d{begChr={,endChr=}(e(eqArr(e("x+y=1") e("x-y=2"))))
+{\eqarray (2x+y=3@x-y=0)\close  	d{begChr={,endChr=}(e(eqArr(e("2x+y=3") e("x-y=0"))))
+f(x)={\matrix (x&"si " x>=0@-x&"sinon")\close  	"f" d(e("x")) "=" d{begChr={,endChr=}(e(m(mr(e("x") e(r[nor]"si " "x≥0")) mr(e("-x") e(r[nor]"sinon")))))
+\eqarray (a&=b+c@&=d) 	eqArr(e("a&=b+c") e("&=d"))
+"vitesse"="distance"/"temps" 	r[nor]"vitesse" "=" f(num(r[nor]"distance") den(r[nor]"temps"))
+\underbrace (a+b)_2 	limLow(e(groupChr(e("a+b"))) lim("2"))
+\overbrace (1+2+3)^n 	limUpp(e(groupChr{chr=⏞,pos=top,vertJc=bot}(e("1+2+3"))) lim("n"))
+\rect (a^2) 	borderBox(e(sSup(e("a") sup("2"))))
+(_2^4)He 	sPre(sub("2") sup("4") e("He"))
+(_92^235)U 	sPre(sub("92") sup("235") e("U"))
+x²+y₁ 	sSup(e("x") sup("2")) "+" sSub(e("y") sub("1"))
+a_n=1/n^2 	sSub(e("a") sub("n")) "=" f(num("1") den(sSup(e("n") sup("2"))))
+S_n=u_0 (1-q^(n+1))/(1-q) 	sSub(e("S") sub("n")) "=" f(num(sSub(e("u") sub("0")) d(e("1-" sSup(e("q") sup("n+1"))))) den("1-q"))
+M((x_A+x_B)/2;(y_A+y_B)/2) 	"M" d(e(f(num(sSub(e("x") sub("A")) "+" sSub(e("x") sub("B"))) den("2")) ";" f(num(sSub(e("y") sub("A")) "+" sSub(e("y") sub("B"))) den("2"))))
+y=f'(a)(x-a)+f(a) 	"y=" sSup(e("f") sup("'")) d(e("a")) d(e("x-a")) "+f" d(e("a"))
+sin (x)=0 	func(fName(r[sty=p]"sin") e(d(e("x")))) "=0 "
+\sqrt x =2 	rad{degHide=1}(deg() e("x")) "=2 "
+(\sqrt 2 )^2 	sSup(e(d(e(rad{degHide=1}(deg() e("2"))))) sup("2"))
+ln (x)<=0 	func(fName(r[sty=p]"ln") e(d(e("x")))) "≤0 "
+\sum _(k=0)^n q^k =(1-q^(n+1))/(1-q) 	nary{chr=∑}(sub("k=0") sup("n") e(sSup(e("q") sup("k")))) "=" f(num("1-" sSup(e("q") sup("n+1"))) den("1-q"))
+\int _0^1 x\dd x =1/2 	nary(sub("0") sup("1") e("xⅆx")) "=" f(num("1") den("2"))
+\sqrt\Delta  	rad{degHide=1}(deg() e("Δ"))

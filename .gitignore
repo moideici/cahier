@@ -1,0 +1,54 @@
+# Rust
+target/
+**/*.rs.bk
+*.pdb
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/jniLibs/
+android/local.properties
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Sorties et binaires livrés
+dist/
+*.exe
+*.msi
+*.log
+*.dpr.lock
+.env
+.env.*
+
+# Cambria Math appartient à Microsoft : ni la police, ni les PDF des essais qui l'embarquent
+cambria*.tt[cf]
+tests/essais/*/out/
+__pycache__/
+
+# Essai web écarté, gardé pour mémoire
+node_modules/
+tests/essais/pagination/bundle.js
+tests/essais/pagination/page.html
+tests/essais/pagination/dom.html
+tests/essais/pagination/.profil/
+
+# Reste sur la machine : notes de travail, essais, charte personnelle, relevés bruts de Word
+AGENTS.md
+CLAUDE.md
+PROJECT.md
+.steward.json
+design/charte/
+design/maquettes/
+docs/1-fiche.md
+docs/2-decisions.md
+docs/3-plan.md
+docs/4-passation.md
+docs/contrats.md
+docs/etude/*
+!docs/etude/maths-cas-oracle.json
+docs/reference-word/commands-raw.txt
+docs/reference-word/ruban.officeUI
+tests/essais/

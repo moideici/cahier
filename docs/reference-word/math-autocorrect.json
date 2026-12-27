@@ -1,0 +1,3122 @@
+﻿[
+    {
+        "name":  "!!",
+        "value":  "‼"
+    },
+    {
+        "name":  "+-",
+        "value":  "±"
+    },
+    {
+        "name":  "-+",
+        "value":  "∓"
+    },
+    {
+        "name":  "-\u003e",
+        "value":  "→"
+    },
+    {
+        "name":  "...",
+        "value":  "…"
+    },
+    {
+        "name":  "::",
+        "value":  "∷"
+    },
+    {
+        "name":  ":=",
+        "value":  "≔"
+    },
+    {
+        "name":  "\u003c\u003c",
+        "value":  "≪"
+    },
+    {
+        "name":  "\u003c=",
+        "value":  "≤"
+    },
+    {
+        "name":  "\u003e=",
+        "value":  "≥"
+    },
+    {
+        "name":  "\u003e\u003e",
+        "value":  "≫"
+    },
+    {
+        "name":  "\\2root",
+        "value":  "√"
+    },
+    {
+        "name":  "\\3root",
+        "value":  "∛"
+    },
+    {
+        "name":  "\\4root",
+        "value":  "∜"
+    },
+    {
+        "name":  "\\AA",
+        "value":  "Å"
+    },
+    {
+        "name":  "\\Alpha",
+        "value":  "Α"
+    },
+    {
+        "name":  "\\Bar",
+        "value":  "̿"
+    },
+    {
+        "name":  "\\Beta",
+        "value":  "Β"
+    },
+    {
+        "name":  "\\Biconditional",
+        "value":  "⇔"
+    },
+    {
+        "name":  "\\Cap",
+        "value":  "⋒"
+    },
+    {
+        "name":  "\\Chi",
+        "value":  "Χ"
+    },
+    {
+        "name":  "\\Colon",
+        "value":  "∷"
+    },
+    {
+        "name":  "\\Cup",
+        "value":  "⋓"
+    },
+    {
+        "name":  "\\Dd",
+        "value":  "ⅅ"
+    },
+    {
+        "name":  "\\Delta",
+        "value":  "Δ"
+    },
+    {
+        "name":  "\\Deltaeq",
+        "value":  "≜"
+    },
+    {
+        "name":  "\\Digamma",
+        "value":  "Ϝ"
+    },
+    {
+        "name":  "\\Downarrow",
+        "value":  "⇓"
+    },
+    {
+        "name":  "\\Epsilon",
+        "value":  "Ε"
+    },
+    {
+        "name":  "\\Eta",
+        "value":  "Η"
+    },
+    {
+        "name":  "\\G",
+        "value":  "Γ"
+    },
+    {
+        "name":  "\\Gamma",
+        "value":  "Γ"
+    },
+    {
+        "name":  "\\Im",
+        "value":  "ℑ"
+    },
+    {
+        "name":  "\\Implication",
+        "value":  "⇒"
+    },
+    {
+        "name":  "\\Implies",
+        "value":  "⇒"
+    },
+    {
+        "name":  "\\Intersection",
+        "value":  "⋂"
+    },
+    {
+        "name":  "\\Iota",
+        "value":  "Ι"
+    },
+    {
+        "name":  "\\Kappa",
+        "value":  "Κ"
+    },
+    {
+        "name":  "\\LF",
+        "value":  "Ⓛ"
+    },
+    {
+        "name":  "\\Lambda",
+        "value":  "Λ"
+    },
+    {
+        "name":  "\\Leftarrow",
+        "value":  "⇐"
+    },
+    {
+        "name":  "\\Leftrightarrow",
+        "value":  "⇔"
+    },
+    {
+        "name":  "\\Lleftarrow",
+        "value":  "⇚"
+    },
+    {
+        "name":  "\\Longleftarrow",
+        "value":  "⟸"
+    },
+    {
+        "name":  "\\Longleftrightarrow",
+        "value":  "⟺"
+    },
+    {
+        "name":  "\\Longrightarrow",
+        "value":  "⟹"
+    },
+    {
+        "name":  "\\Lsh",
+        "value":  "↰"
+    },
+    {
+        "name":  "\\Mu",
+        "value":  "Μ"
+    },
+    {
+        "name":  "\\Nu",
+        "value":  "Ν"
+    },
+    {
+        "name":  "\\O",
+        "value":  "Ο"
+    },
+    {
+        "name":  "\\Omega",
+        "value":  "Ω"
+    },
+    {
+        "name":  "\\Omicron",
+        "value":  "Ο"
+    },
+    {
+        "name":  "\\Phi",
+        "value":  "Φ"
+    },
+    {
+        "name":  "\\Pi",
+        "value":  "Π"
+    },
+    {
+        "name":  "\\Psi",
+        "value":  "Ψ"
+    },
+    {
+        "name":  "\\Rangle",
+        "value":  "⟫"
+    },
+    {
+        "name":  "\\Rbrack",
+        "value":  "⟧"
+    },
+    {
+        "name":  "\\Re",
+        "value":  "ℜ"
+    },
+    {
+        "name":  "\\Rho",
+        "value":  "Ρ"
+    },
+    {
+        "name":  "\\Rightarrow",
+        "value":  "⇒"
+    },
+    {
+        "name":  "\\Rrightarrow",
+        "value":  "⇛"
+    },
+    {
+        "name":  "\\Rsh",
+        "value":  "↱"
+    },
+    {
+        "name":  "\\Sigma",
+        "value":  "Σ"
+    },
+    {
+        "name":  "\\Subset",
+        "value":  "⋐"
+    },
+    {
+        "name":  "\\Supset",
+        "value":  "⋑"
+    },
+    {
+        "name":  "\\Tau",
+        "value":  "Τ"
+    },
+    {
+        "name":  "\\TeX",
+        "value":  "Ⓣ"
+    },
+    {
+        "name":  "\\Theta",
+        "value":  "Θ"
+    },
+    {
+        "name":  "\\Ubar",
+        "value":  "̳"
+    },
+    {
+        "name":  "\\Union",
+        "value":  "⋃"
+    },
+    {
+        "name":  "\\Uparrow",
+        "value":  "⇑"
+    },
+    {
+        "name":  "\\Updownarrow",
+        "value":  "⇕"
+    },
+    {
+        "name":  "\\Upsilon",
+        "value":  "Υ"
+    },
+    {
+        "name":  "\\Vert",
+        "value":  "‖"
+    },
+    {
+        "name":  "\\Vmatrix",
+        "value":  "⒩"
+    },
+    {
+        "name":  "\\Vvdash",
+        "value":  "⊪"
+    },
+    {
+        "name":  "\\Xi",
+        "value":  "Ξ"
+    },
+    {
+        "name":  "\\Zeta",
+        "value":  "Ζ"
+    },
+    {
+        "name":  "\\above",
+        "value":  "┴"
+    },
+    {
+        "name":  "\\acute",
+        "value":  "́"
+    },
+    {
+        "name":  "\\adjoint",
+        "value":  "†"
+    },
+    {
+        "name":  "\\aleph",
+        "value":  "ℵ"
+    },
+    {
+        "name":  "\\alpha",
+        "value":  "α"
+    },
+    {
+        "name":  "\\amalg",
+        "value":  "∐"
+    },
+    {
+        "name":  "\\and",
+        "value":  "∧"
+    },
+    {
+        "name":  "\\angle",
+        "value":  "∠"
+    },
+    {
+        "name":  "\\angmsd",
+        "value":  "∡"
+    },
+    {
+        "name":  "\\angrtvb",
+        "value":  "⊾"
+    },
+    {
+        "name":  "\\angsph",
+        "value":  "∢"
+    },
+    {
+        "name":  "\\aoint",
+        "value":  "∳"
+    },
+    {
+        "name":  "\\approx",
+        "value":  "≈"
+    },
+    {
+        "name":  "\\approxeq",
+        "value":  "≊"
+    },
+    {
+        "name":  "\\arc",
+        "value":  "⏜"
+    },
+    {
+        "name":  "\\asmash",
+        "value":  "⬆"
+    },
+    {
+        "name":  "\\ast",
+        "value":  "∗"
+    },
+    {
+        "name":  "\\asymp",
+        "value":  "≍"
+    },
+    {
+        "name":  "\\atop",
+        "value":  "¦"
+    },
+    {
+        "name":  "\\backsim",
+        "value":  "∽"
+    },
+    {
+        "name":  "\\backsimeq",
+        "value":  "⋍"
+    },
+    {
+        "name":  "\\bar",
+        "value":  "̅"
+    },
+    {
+        "name":  "\\because",
+        "value":  "∵"
+    },
+    {
+        "name":  "\\begin",
+        "value":  "〖"
+    },
+    {
+        "name":  "\\belongs",
+        "value":  "∈"
+    },
+    {
+        "name":  "\\below",
+        "value":  "┬"
+    },
+    {
+        "name":  "\\bet",
+        "value":  "ℶ"
+    },
+    {
+        "name":  "\\beta",
+        "value":  "β"
+    },
+    {
+        "name":  "\\beth",
+        "value":  "ℶ"
+    },
+    {
+        "name":  "\\between",
+        "value":  "≬"
+    },
+    {
+        "name":  "\\biconditional",
+        "value":  "↔"
+    },
+    {
+        "name":  "\\bigcap",
+        "value":  "⋂"
+    },
+    {
+        "name":  "\\bigcapdot",
+        "value":  "⨃"
+    },
+    {
+        "name":  "\\bigcup",
+        "value":  "⋃"
+    },
+    {
+        "name":  "\\bigodot",
+        "value":  "⨀"
+    },
+    {
+        "name":  "\\bigoplus",
+        "value":  "⨁"
+    },
+    {
+        "name":  "\\bigotimes",
+        "value":  "⨂"
+    },
+    {
+        "name":  "\\bigsqcap",
+        "value":  "⨅"
+    },
+    {
+        "name":  "\\bigsqcup",
+        "value":  "⨆"
+    },
+    {
+        "name":  "\\bigudot",
+        "value":  "⨃"
+    },
+    {
+        "name":  "\\biguplus",
+        "value":  "⨄"
+    },
+    {
+        "name":  "\\bigvee",
+        "value":  "⋁"
+    },
+    {
+        "name":  "\\bigwedge",
+        "value":  "⋀"
+    },
+    {
+        "name":  "\\binomial",
+        "value":  "(a+b)^n=∑_(k=0)^n ▒(n¦k)a^k b^(n-k)"
+    },
+    {
+        "name":  "\\bot",
+        "value":  "⊥"
+    },
+    {
+        "name":  "\\bowtie",
+        "value":  "⋈"
+    },
+    {
+        "name":  "\\box",
+        "value":  "□"
+    },
+    {
+        "name":  "\\boxdot",
+        "value":  "⊡"
+    },
+    {
+        "name":  "\\boxminus",
+        "value":  "⊟"
+    },
+    {
+        "name":  "\\boxplus",
+        "value":  "⊞"
+    },
+    {
+        "name":  "\\boxtimes",
+        "value":  "⊠"
+    },
+    {
+        "name":  "\\bra",
+        "value":  "⟨"
+    },
+    {
+        "name":  "\\break",
+        "value":  "⤶"
+    },
+    {
+        "name":  "\\breve",
+        "value":  "̆"
+    },
+    {
+        "name":  "\\bullet",
+        "value":  "∙"
+    },
+    {
+        "name":  "\\bumpe",
+        "value":  "≏"
+    },
+    {
+        "name":  "\\bumpeq",
+        "value":  "≎"
+    },
+    {
+        "name":  "\\cap",
+        "value":  "∩"
+    },
+    {
+        "name":  "\\cases",
+        "value":  "Ⓒ"
+    },
+    {
+        "name":  "\\cbrt",
+        "value":  "∛"
+    },
+    {
+        "name":  "\\cdot",
+        "value":  "⋅"
+    },
+    {
+        "name":  "\\cdots",
+        "value":  "⋯"
+    },
+    {
+        "name":  "\\cents",
+        "value":  "¢"
+    },
+    {
+        "name":  "\\check",
+        "value":  "̌"
+    },
+    {
+        "name":  "\\chi",
+        "value":  "χ"
+    },
+    {
+        "name":  "\\circ",
+        "value":  "∘"
+    },
+    {
+        "name":  "\\circeq",
+        "value":  "≗"
+    },
+    {
+        "name":  "\\circle",
+        "value":  "◯"
+    },
+    {
+        "name":  "\\circlearrowleft",
+        "value":  "↺"
+    },
+    {
+        "name":  "\\circlearrowright",
+        "value":  "↻"
+    },
+    {
+        "name":  "\\circledot",
+        "value":  "⊙"
+    },
+    {
+        "name":  "\\close",
+        "value":  "┤"
+    },
+    {
+        "name":  "\\clubsuit",
+        "value":  "♣"
+    },
+    {
+        "name":  "\\coint",
+        "value":  "∲"
+    },
+    {
+        "name":  "\\comp",
+        "value":  "∘"
+    },
+    {
+        "name":  "\\complement",
+        "value":  "∁"
+    },
+    {
+        "name":  "\\cong",
+        "value":  "≅"
+    },
+    {
+        "name":  "\\contains",
+        "value":  "∋"
+    },
+    {
+        "name":  "\\contradiction",
+        "value":  "⊥"
+    },
+    {
+        "name":  "\\coprod",
+        "value":  "∐"
+    },
+    {
+        "name":  "\\corr",
+        "value":  "ρ"
+    },
+    {
+        "name":  "\\cup",
+        "value":  "∪"
+    },
+    {
+        "name":  "\\curlyvee",
+        "value":  "⋎"
+    },
+    {
+        "name":  "\\curlywedge",
+        "value":  "⋏"
+    },
+    {
+        "name":  "\\curvearrowleft",
+        "value":  "↶"
+    },
+    {
+        "name":  "\\curvearrowright",
+        "value":  "↷"
+    },
+    {
+        "name":  "\\cwint",
+        "value":  "∱"
+    },
+    {
+        "name":  "\\dag",
+        "value":  "†"
+    },
+    {
+        "name":  "\\dagger",
+        "value":  "†"
+    },
+    {
+        "name":  "\\dalet",
+        "value":  "ℸ"
+    },
+    {
+        "name":  "\\daleth",
+        "value":  "ℸ"
+    },
+    {
+        "name":  "\\dasharrowleft",
+        "value":  "⇠"
+    },
+    {
+        "name":  "\\dasharrowright",
+        "value":  "⇢"
+    },
+    {
+        "name":  "\\dashv",
+        "value":  "⊣"
+    },
+    {
+        "name":  "\\dd",
+        "value":  "ⅆ"
+    },
+    {
+        "name":  "\\ddag",
+        "value":  "‡"
+    },
+    {
+        "name":  "\\ddagger",
+        "value":  "‡"
+    },
+    {
+        "name":  "\\ddddot",
+        "value":  "⃜"
+    },
+    {
+        "name":  "\\dddot",
+        "value":  "⃛"
+    },
+    {
+        "name":  "\\ddot",
+        "value":  "̈"
+    },
+    {
+        "name":  "\\ddots",
+        "value":  "⋱"
+    },
+    {
+        "name":  "\\defeq",
+        "value":  "≝"
+    },
+    {
+        "name":  "\\deg",
+        "value":  "°"
+    },
+    {
+        "name":  "\\degC",
+        "value":  "℃"
+    },
+    {
+        "name":  "\\degc",
+        "value":  "℃"
+    },
+    {
+        "name":  "\\degf",
+        "value":  "℉"
+    },
+    {
+        "name":  "\\degree",
+        "value":  "°"
+    },
+    {
+        "name":  "\\delta",
+        "value":  "δ"
+    },
+    {
+        "name":  "\\diamond",
+        "value":  "⋄"
+    },
+    {
+        "name":  "\\diamondsuit",
+        "value":  "♢"
+    },
+    {
+        "name":  "\\directsum",
+        "value":  "⊕"
+    },
+    {
+        "name":  "\\div",
+        "value":  "÷"
+    },
+    {
+        "name":  "\\divide",
+        "value":  "∣"
+    },
+    {
+        "name":  "\\divideontimes",
+        "value":  "⋇"
+    },
+    {
+        "name":  "\\dot",
+        "value":  "̇"
+    },
+    {
+        "name":  "\\doteq",
+        "value":  "≐"
+    },
+    {
+        "name":  "\\dotminus",
+        "value":  "∸"
+    },
+    {
+        "name":  "\\dotplus",
+        "value":  "∔"
+    },
+    {
+        "name":  "\\dots",
+        "value":  "…"
+    },
+    {
+        "name":  "\\doubleA",
+        "value":  "𝔸"
+    },
+    {
+        "name":  "\\doubleB",
+        "value":  "𝔹"
+    },
+    {
+        "name":  "\\doubleC",
+        "value":  "ℂ"
+    },
+    {
+        "name":  "\\doubleD",
+        "value":  "𝔻"
+    },
+    {
+        "name":  "\\doubleE",
+        "value":  "𝔼"
+    },
+    {
+        "name":  "\\doubleF",
+        "value":  "𝔽"
+    },
+    {
+        "name":  "\\doubleG",
+        "value":  "𝔾"
+    },
+    {
+        "name":  "\\doubleH",
+        "value":  "ℍ"
+    },
+    {
+        "name":  "\\doubleI",
+        "value":  "𝕀"
+    },
+    {
+        "name":  "\\doubleJ",
+        "value":  "𝕁"
+    },
+    {
+        "name":  "\\doubleK",
+        "value":  "𝕂"
+    },
+    {
+        "name":  "\\doubleL",
+        "value":  "𝕃"
+    },
+    {
+        "name":  "\\doubleM",
+        "value":  "𝕄"
+    },
+    {
+        "name":  "\\doubleN",
+        "value":  "ℕ"
+    },
+    {
+        "name":  "\\doubleO",
+        "value":  "𝕆"
+    },
+    {
+        "name":  "\\doubleP",
+        "value":  "ℙ"
+    },
+    {
+        "name":  "\\doubleQ",
+        "value":  "ℚ"
+    },
+    {
+        "name":  "\\doubleR",
+        "value":  "ℝ"
+    },
+    {
+        "name":  "\\doubleS",
+        "value":  "𝕊"
+    },
+    {
+        "name":  "\\doubleT",
+        "value":  "𝕋"
+    },
+    {
+        "name":  "\\doubleU",
+        "value":  "𝕌"
+    },
+    {
+        "name":  "\\doubleV",
+        "value":  "𝕍"
+    },
+    {
+        "name":  "\\doubleW",
+        "value":  "𝕎"
+    },
+    {
+        "name":  "\\doubleX",
+        "value":  "𝕏"
+    },
+    {
+        "name":  "\\doubleY",
+        "value":  "𝕐"
+    },
+    {
+        "name":  "\\doubleZ",
+        "value":  "ℤ"
+    },
+    {
+        "name":  "\\doublea",
+        "value":  "𝕒"
+    },
+    {
+        "name":  "\\doubleb",
+        "value":  "𝕓"
+    },
+    {
+        "name":  "\\doublec",
+        "value":  "𝕔"
+    },
+    {
+        "name":  "\\doubled",
+        "value":  "𝕕"
+    },
+    {
+        "name":  "\\doublee",
+        "value":  "𝕖"
+    },
+    {
+        "name":  "\\doublef",
+        "value":  "𝕗"
+    },
+    {
+        "name":  "\\doubleg",
+        "value":  "𝕘"
+    },
+    {
+        "name":  "\\doubleh",
+        "value":  "𝕙"
+    },
+    {
+        "name":  "\\doublei",
+        "value":  "𝕚"
+    },
+    {
+        "name":  "\\doubleint",
+        "value":  "∬"
+    },
+    {
+        "name":  "\\doublej",
+        "value":  "𝕛"
+    },
+    {
+        "name":  "\\doublek",
+        "value":  "𝕜"
+    },
+    {
+        "name":  "\\doublel",
+        "value":  "𝕝"
+    },
+    {
+        "name":  "\\doublem",
+        "value":  "𝕞"
+    },
+    {
+        "name":  "\\doublen",
+        "value":  "𝕟"
+    },
+    {
+        "name":  "\\doubleo",
+        "value":  "𝕠"
+    },
+    {
+        "name":  "\\doublep",
+        "value":  "𝕡"
+    },
+    {
+        "name":  "\\doubleprime",
+        "value":  "″"
+    },
+    {
+        "name":  "\\doubleq",
+        "value":  "𝕢"
+    },
+    {
+        "name":  "\\doubler",
+        "value":  "𝕣"
+    },
+    {
+        "name":  "\\doubles",
+        "value":  "𝕤"
+    },
+    {
+        "name":  "\\doublet",
+        "value":  "𝕥"
+    },
+    {
+        "name":  "\\doubleu",
+        "value":  "𝕦"
+    },
+    {
+        "name":  "\\doublev",
+        "value":  "𝕧"
+    },
+    {
+        "name":  "\\doublew",
+        "value":  "𝕨"
+    },
+    {
+        "name":  "\\doublex",
+        "value":  "𝕩"
+    },
+    {
+        "name":  "\\doubley",
+        "value":  "𝕪"
+    },
+    {
+        "name":  "\\doublez",
+        "value":  "𝕫"
+    },
+    {
+        "name":  "\\downarrow",
+        "value":  "↓"
+    },
+    {
+        "name":  "\\downarrows",
+        "value":  "⇊"
+    },
+    {
+        "name":  "\\downharpoonleft",
+        "value":  "⇃"
+    },
+    {
+        "name":  "\\downharpoonright",
+        "value":  "⇂"
+    },
+    {
+        "name":  "\\dprime",
+        "value":  "″"
+    },
+    {
+        "name":  "\\dsmash",
+        "value":  "⬇"
+    },
+    {
+        "name":  "\\ee",
+        "value":  "ⅇ"
+    },
+    {
+        "name":  "\\element",
+        "value":  "∈"
+    },
+    {
+        "name":  "\\ell",
+        "value":  "ℓ"
+    },
+    {
+        "name":  "\\emptyset",
+        "value":  "∅"
+    },
+    {
+        "name":  "\\emsp",
+        "value":  " "
+    },
+    {
+        "name":  "\\end",
+        "value":  "〗"
+    },
+    {
+        "name":  "\\endproof",
+        "value":  "∎"
+    },
+    {
+        "name":  "\\ensp",
+        "value":  " "
+    },
+    {
+        "name":  "\\entailment",
+        "value":  "⊨"
+    },
+    {
+        "name":  "\\epar",
+        "value":  "⋕"
+    },
+    {
+        "name":  "\\epsilon",
+        "value":  "ϵ"
+    },
+    {
+        "name":  "\\eqarray",
+        "value":  "█"
+    },
+    {
+        "name":  "\\eqcirc",
+        "value":  "≖"
+    },
+    {
+        "name":  "\\eqgtr",
+        "value":  "⋟"
+    },
+    {
+        "name":  "\\eqless",
+        "value":  "⋞"
+    },
+    {
+        "name":  "\\equalparallel",
+        "value":  "⋕"
+    },
+    {
+        "name":  "\\equiv",
+        "value":  "≡"
+    },
+    {
+        "name":  "\\eta",
+        "value":  "η"
+    },
+    {
+        "name":  "\\eth",
+        "value":  "ð"
+    },
+    {
+        "name":  "\\euler",
+        "value":  "ℇ"
+    },
+    {
+        "name":  "\\euro",
+        "value":  "℮"
+    },
+    {
+        "name":  "\\exists",
+        "value":  "∃"
+    },
+    {
+        "name":  "\\expect",
+        "value":  "𝔼"
+    },
+    {
+        "name":  "\\fallingdotseq",
+        "value":  "≒"
+    },
+    {
+        "name":  "\\false",
+        "value":  "⊥"
+    },
+    {
+        "name":  "\\forall",
+        "value":  "∀"
+    },
+    {
+        "name":  "\\forces",
+        "value":  "⊩"
+    },
+    {
+        "name":  "\\foreach",
+        "value":  "∀"
+    },
+    {
+        "name":  "\\forsome",
+        "value":  "∃"
+    },
+    {
+        "name":  "\\frakturA",
+        "value":  "𝔄"
+    },
+    {
+        "name":  "\\frakturB",
+        "value":  "𝔅"
+    },
+    {
+        "name":  "\\frakturC",
+        "value":  "ℭ"
+    },
+    {
+        "name":  "\\frakturD",
+        "value":  "𝔇"
+    },
+    {
+        "name":  "\\frakturE",
+        "value":  "𝔈"
+    },
+    {
+        "name":  "\\frakturF",
+        "value":  "𝔉"
+    },
+    {
+        "name":  "\\frakturG",
+        "value":  "𝔊"
+    },
+    {
+        "name":  "\\frakturH",
+        "value":  "ℌ"
+    },
+    {
+        "name":  "\\frakturI",
+        "value":  "ℑ"
+    },
+    {
+        "name":  "\\frakturJ",
+        "value":  "𝔍"
+    },
+    {
+        "name":  "\\frakturK",
+        "value":  "𝔎"
+    },
+    {
+        "name":  "\\frakturL",
+        "value":  "𝔏"
+    },
+    {
+        "name":  "\\frakturM",
+        "value":  "𝔐"
+    },
+    {
+        "name":  "\\frakturN",
+        "value":  "𝔑"
+    },
+    {
+        "name":  "\\frakturO",
+        "value":  "𝔒"
+    },
+    {
+        "name":  "\\frakturP",
+        "value":  "𝔓"
+    },
+    {
+        "name":  "\\frakturQ",
+        "value":  "𝔔"
+    },
+    {
+        "name":  "\\frakturR",
+        "value":  "ℜ"
+    },
+    {
+        "name":  "\\frakturS",
+        "value":  "𝔖"
+    },
+    {
+        "name":  "\\frakturT",
+        "value":  "𝔗"
+    },
+    {
+        "name":  "\\frakturU",
+        "value":  "𝔘"
+    },
+    {
+        "name":  "\\frakturV",
+        "value":  "𝔙"
+    },
+    {
+        "name":  "\\frakturW",
+        "value":  "𝔚"
+    },
+    {
+        "name":  "\\frakturX",
+        "value":  "𝔛"
+    },
+    {
+        "name":  "\\frakturY",
+        "value":  "𝔜"
+    },
+    {
+        "name":  "\\frakturZ",
+        "value":  "ℨ"
+    },
+    {
+        "name":  "\\fraktura",
+        "value":  "𝔞"
+    },
+    {
+        "name":  "\\frakturb",
+        "value":  "𝔟"
+    },
+    {
+        "name":  "\\frakturc",
+        "value":  "𝔠"
+    },
+    {
+        "name":  "\\frakturd",
+        "value":  "𝔡"
+    },
+    {
+        "name":  "\\frakture",
+        "value":  "𝔢"
+    },
+    {
+        "name":  "\\frakturf",
+        "value":  "𝔣"
+    },
+    {
+        "name":  "\\frakturg",
+        "value":  "𝔤"
+    },
+    {
+        "name":  "\\frakturh",
+        "value":  "𝔥"
+    },
+    {
+        "name":  "\\frakturi",
+        "value":  "𝔦"
+    },
+    {
+        "name":  "\\frakturj",
+        "value":  "𝔧"
+    },
+    {
+        "name":  "\\frakturk",
+        "value":  "𝔨"
+    },
+    {
+        "name":  "\\frakturl",
+        "value":  "𝔩"
+    },
+    {
+        "name":  "\\frakturm",
+        "value":  "𝔪"
+    },
+    {
+        "name":  "\\frakturn",
+        "value":  "𝔫"
+    },
+    {
+        "name":  "\\frakturo",
+        "value":  "𝔬"
+    },
+    {
+        "name":  "\\frakturp",
+        "value":  "𝔭"
+    },
+    {
+        "name":  "\\frakturq",
+        "value":  "𝔮"
+    },
+    {
+        "name":  "\\frakturr",
+        "value":  "𝔯"
+    },
+    {
+        "name":  "\\frakturs",
+        "value":  "𝔰"
+    },
+    {
+        "name":  "\\frakturt",
+        "value":  "𝔱"
+    },
+    {
+        "name":  "\\frakturu",
+        "value":  "𝔲"
+    },
+    {
+        "name":  "\\frakturv",
+        "value":  "𝔳"
+    },
+    {
+        "name":  "\\frakturw",
+        "value":  "𝔴"
+    },
+    {
+        "name":  "\\frakturx",
+        "value":  "𝔵"
+    },
+    {
+        "name":  "\\fraktury",
+        "value":  "𝔶"
+    },
+    {
+        "name":  "\\frakturz",
+        "value":  "𝔷"
+    },
+    {
+        "name":  "\\frown",
+        "value":  "⌑"
+    },
+    {
+        "name":  "\\funcapply",
+        "value":  "⁡"
+    },
+    {
+        "name":  "\\gamma",
+        "value":  "γ"
+    },
+    {
+        "name":  "\\ge",
+        "value":  "≥"
+    },
+    {
+        "name":  "\\geq",
+        "value":  "≥"
+    },
+    {
+        "name":  "\\geqq",
+        "value":  "≧"
+    },
+    {
+        "name":  "\\gets",
+        "value":  "←"
+    },
+    {
+        "name":  "\\gg",
+        "value":  "≫"
+    },
+    {
+        "name":  "\\ggg",
+        "value":  "⋙"
+    },
+    {
+        "name":  "\\gimel",
+        "value":  "ℷ"
+    },
+    {
+        "name":  "\\gneqq",
+        "value":  "≩"
+    },
+    {
+        "name":  "\\gnsim",
+        "value":  "⋧"
+    },
+    {
+        "name":  "\\grad",
+        "value":  "∇"
+    },
+    {
+        "name":  "\\grave",
+        "value":  "̀"
+    },
+    {
+        "name":  "\\gtrdot",
+        "value":  "⋗"
+    },
+    {
+        "name":  "\\gtreqless",
+        "value":  "⋛"
+    },
+    {
+        "name":  "\\gtrless",
+        "value":  "≷"
+    },
+    {
+        "name":  "\\gtrsim",
+        "value":  "≳"
+    },
+    {
+        "name":  "\\hadamard",
+        "value":  "⊙"
+    },
+    {
+        "name":  "\\hairsp",
+        "value":  " "
+    },
+    {
+        "name":  "\\hat",
+        "value":  "̂"
+    },
+    {
+        "name":  "\\hbar",
+        "value":  "ℏ"
+    },
+    {
+        "name":  "\\heartsuit",
+        "value":  "♡"
+    },
+    {
+        "name":  "\\hookleftarrow",
+        "value":  "↩"
+    },
+    {
+        "name":  "\\hookrightarrow",
+        "value":  "↪"
+    },
+    {
+        "name":  "\\hphantom",
+        "value":  "⬄"
+    },
+    {
+        "name":  "\\hsmash",
+        "value":  "⬌"
+    },
+    {
+        "name":  "\\hvec",
+        "value":  "⃑"
+    },
+    {
+        "name":  "\\identity",
+        "value":  "𝐈"
+    },
+    {
+        "name":  "\\identitymatrix",
+        "value":  "(■(1\u00260\u00260@0\u00261\u00260@0\u00260\u00261))"
+    },
+    {
+        "name":  "\\ii",
+        "value":  "ⅈ"
+    },
+    {
+        "name":  "\\iiiint",
+        "value":  "⨌"
+    },
+    {
+        "name":  "\\iiint",
+        "value":  "∭"
+    },
+    {
+        "name":  "\\iint",
+        "value":  "∬"
+    },
+    {
+        "name":  "\\imath",
+        "value":  "ı"
+    },
+    {
+        "name":  "\\implication",
+        "value":  "→"
+    },
+    {
+        "name":  "\\implies",
+        "value":  "→"
+    },
+    {
+        "name":  "\\in",
+        "value":  "∈"
+    },
+    {
+        "name":  "\\inc",
+        "value":  "∆"
+    },
+    {
+        "name":  "\\infinity",
+        "value":  "∞"
+    },
+    {
+        "name":  "\\infty",
+        "value":  "∞"
+    },
+    {
+        "name":  "\\int",
+        "value":  "∫"
+    },
+    {
+        "name":  "\\integral",
+        "value":  "1/2π ∫_0^2π ▒ⅆθ/(a+b sin θ)=1/√(a^2-b^2)"
+    },
+    {
+        "name":  "\\intercal",
+        "value":  "⊺"
+    },
+    {
+        "name":  "\\intersection",
+        "value":  "∩"
+    },
+    {
+        "name":  "\\iota",
+        "value":  "ι"
+    },
+    {
+        "name":  "\\itimes",
+        "value":  "⁢"
+    },
+    {
+        "name":  "\\j",
+        "value":  "Jay"
+    },
+    {
+        "name":  "\\jj",
+        "value":  "ⅉ"
+    },
+    {
+        "name":  "\\jmath",
+        "value":  "ȷ"
+    },
+    {
+        "name":  "\\join",
+        "value":  "⋈"
+    },
+    {
+        "name":  "\\kappa",
+        "value":  "κ"
+    },
+    {
+        "name":  "\\ket",
+        "value":  "⟩"
+    },
+    {
+        "name":  "\\kron",
+        "value":  "⊗"
+    },
+    {
+        "name":  "\\lambda",
+        "value":  "λ"
+    },
+    {
+        "name":  "\\land",
+        "value":  "∧"
+    },
+    {
+        "name":  "\\langle",
+        "value":  "〈"
+    },
+    {
+        "name":  "\\laplace",
+        "value":  "∆"
+    },
+    {
+        "name":  "\\lbbrack",
+        "value":  "⟦"
+    },
+    {
+        "name":  "\\lbrace",
+        "value":  "\\{"
+    },
+    {
+        "name":  "\\lbrack",
+        "value":  "["
+    },
+    {
+        "name":  "\\lceil",
+        "value":  "⌈"
+    },
+    {
+        "name":  "\\ldiv",
+        "value":  "∕"
+    },
+    {
+        "name":  "\\ldivide",
+        "value":  "∕"
+    },
+    {
+        "name":  "\\ldots",
+        "value":  "…"
+    },
+    {
+        "name":  "\\ldsh",
+        "value":  "↲"
+    },
+    {
+        "name":  "\\le",
+        "value":  "≤"
+    },
+    {
+        "name":  "\\left",
+        "value":  "├"
+    },
+    {
+        "name":  "\\leftarrow",
+        "value":  "←"
+    },
+    {
+        "name":  "\\leftarrowtail",
+        "value":  "↢"
+    },
+    {
+        "name":  "\\leftharpoondown",
+        "value":  "↽"
+    },
+    {
+        "name":  "\\leftharpoonup",
+        "value":  "↼"
+    },
+    {
+        "name":  "\\leftleftarrows",
+        "value":  "⇇"
+    },
+    {
+        "name":  "\\leftrightarrow",
+        "value":  "↔"
+    },
+    {
+        "name":  "\\leftrightarrows",
+        "value":  "⇆"
+    },
+    {
+        "name":  "\\leftrightharpoons",
+        "value":  "⇋"
+    },
+    {
+        "name":  "\\leftrightwavearrow",
+        "value":  "↭"
+    },
+    {
+        "name":  "\\leftsquigarrow",
+        "value":  "⇜"
+    },
+    {
+        "name":  "\\leftthreetimes",
+        "value":  "⋋"
+    },
+    {
+        "name":  "\\leftwavearrow",
+        "value":  "↜"
+    },
+    {
+        "name":  "\\leq",
+        "value":  "≤"
+    },
+    {
+        "name":  "\\leqq",
+        "value":  "≦"
+    },
+    {
+        "name":  "\\lessdot",
+        "value":  "⋖"
+    },
+    {
+        "name":  "\\lesseqgtr",
+        "value":  "⋚"
+    },
+    {
+        "name":  "\\lessgtr",
+        "value":  "≶"
+    },
+    {
+        "name":  "\\lesssim",
+        "value":  "≲"
+    },
+    {
+        "name":  "\\lfloor",
+        "value":  "⌊"
+    },
+    {
+        "name":  "\\lhvec",
+        "value":  "⃐"
+    },
+    {
+        "name":  "\\limit",
+        "value":  "lim_(n→∞)⁡〖(1+1/n)^n〗=e"
+    },
+    {
+        "name":  "\\line",
+        "value":  "⃡"
+    },
+    {
+        "name":  "\\ll",
+        "value":  "≪"
+    },
+    {
+        "name":  "\\lll",
+        "value":  "⋘"
+    },
+    {
+        "name":  "\\lmoust",
+        "value":  "⎰"
+    },
+    {
+        "name":  "\\lneqq",
+        "value":  "≨"
+    },
+    {
+        "name":  "\\lnsim",
+        "value":  "⋦"
+    },
+    {
+        "name":  "\\longleftarrow",
+        "value":  "⟵"
+    },
+    {
+        "name":  "\\longleftrightarrow",
+        "value":  "⟷"
+    },
+    {
+        "name":  "\\longmapsto",
+        "value":  "⟼"
+    },
+    {
+        "name":  "\\longmapstoleft",
+        "value":  "⟻"
+    },
+    {
+        "name":  "\\longrightarrow",
+        "value":  "⟶"
+    },
+    {
+        "name":  "\\looparrowleft",
+        "value":  "↫"
+    },
+    {
+        "name":  "\\looparrowright",
+        "value":  "↬"
+    },
+    {
+        "name":  "\\lor",
+        "value":  "∨"
+    },
+    {
+        "name":  "\\lrhar",
+        "value":  "⇋"
+    },
+    {
+        "name":  "\\ltimes",
+        "value":  "⋉"
+    },
+    {
+        "name":  "\\lvec",
+        "value":  "⃖"
+    },
+    {
+        "name":  "\\mapsto",
+        "value":  "↦"
+    },
+    {
+        "name":  "\\mapstoleft",
+        "value":  "↤"
+    },
+    {
+        "name":  "\\mathbb{N}",
+        "value":  "ℕ"
+    },
+    {
+        "name":  "\\mathbb{Q}",
+        "value":  "ℚ"
+    },
+    {
+        "name":  "\\mathbb{R}",
+        "value":  "ℝ"
+    },
+    {
+        "name":  "\\mathbb{Z}",
+        "value":  "ℤ"
+    },
+    {
+        "name":  "\\mathscr{B}",
+        "value":  "ℬ"
+    },
+    {
+        "name":  "\\mathscr{E}",
+        "value":  "ℰ"
+    },
+    {
+        "name":  "\\mathscr{F}",
+        "value":  "ℱ"
+    },
+    {
+        "name":  "\\mathscr{M}",
+        "value":  "ℳ"
+    },
+    {
+        "name":  "\\mathscr{R}",
+        "value":  "ℛ"
+    },
+    {
+        "name":  "\\mathscr{o}",
+        "value":  "ℴ"
+    },
+    {
+        "name":  "\\matrix",
+        "value":  "■"
+    },
+    {
+        "name":  "\\mean",
+        "value":  "μ"
+    },
+    {
+        "name":  "\\measangle",
+        "value":  "∡"
+    },
+    {
+        "name":  "\\medsp",
+        "value":  " "
+    },
+    {
+        "name":  "\\mho",
+        "value":  "℧"
+    },
+    {
+        "name":  "\\mid",
+        "value":  "∣"
+    },
+    {
+        "name":  "\\middle",
+        "value":  "ⓜ"
+    },
+    {
+        "name":  "\\models",
+        "value":  "⊨"
+    },
+    {
+        "name":  "\\mp",
+        "value":  "∓"
+    },
+    {
+        "name":  "\\mu",
+        "value":  "μ"
+    },
+    {
+        "name":  "\\muchgreater",
+        "value":  "≫"
+    },
+    {
+        "name":  "\\muchless",
+        "value":  "≪"
+    },
+    {
+        "name":  "\\multimap",
+        "value":  "⊸"
+    },
+    {
+        "name":  "\\nLeftarrow",
+        "value":  "⇍"
+    },
+    {
+        "name":  "\\nLeftrightarrow",
+        "value":  "⇎"
+    },
+    {
+        "name":  "\\nRightarrow",
+        "value":  "⇏"
+    },
+    {
+        "name":  "\\nVDash",
+        "value":  "⊯"
+    },
+    {
+        "name":  "\\nVdash",
+        "value":  "⊮"
+    },
+    {
+        "name":  "\\nabla",
+        "value":  "∇"
+    },
+    {
+        "name":  "\\nand",
+        "value":  "⊼"
+    },
+    {
+        "name":  "\\napprox",
+        "value":  "≉"
+    },
+    {
+        "name":  "\\naryand",
+        "value":  "▒"
+    },
+    {
+        "name":  "\\nasymp",
+        "value":  "≭"
+    },
+    {
+        "name":  "\\nbsp",
+        "value":  " "
+    },
+    {
+        "name":  "\\ncong",
+        "value":  "≇"
+    },
+    {
+        "name":  "\\ne",
+        "value":  "≠"
+    },
+    {
+        "name":  "\\nearrow",
+        "value":  "↗"
+    },
+    {
+        "name":  "\\neg",
+        "value":  "¬"
+    },
+    {
+        "name":  "\\neq",
+        "value":  "≠"
+    },
+    {
+        "name":  "\\nequiv",
+        "value":  "≢"
+    },
+    {
+        "name":  "\\nexists",
+        "value":  "∄"
+    },
+    {
+        "name":  "\\nge",
+        "value":  "≱"
+    },
+    {
+        "name":  "\\ngeq",
+        "value":  "≱"
+    },
+    {
+        "name":  "\\ngt",
+        "value":  "≯"
+    },
+    {
+        "name":  "\\ni",
+        "value":  "∋"
+    },
+    {
+        "name":  "\\nleftarrow",
+        "value":  "↚"
+    },
+    {
+        "name":  "\\nleftrightarrow",
+        "value":  "↮"
+    },
+    {
+        "name":  "\\nleq",
+        "value":  "≰"
+    },
+    {
+        "name":  "\\nless",
+        "value":  "≮"
+    },
+    {
+        "name":  "\\nlt",
+        "value":  "≮"
+    },
+    {
+        "name":  "\\nmid",
+        "value":  "∤"
+    },
+    {
+        "name":  "\\nor",
+        "value":  "⊽"
+    },
+    {
+        "name":  "\\norm",
+        "value":  "‖"
+    },
+    {
+        "name":  "\\not",
+        "value":  "¬"
+    },
+    {
+        "name":  "\\notapprox",
+        "value":  "≉"
+    },
+    {
+        "name":  "\\notcong",
+        "value":  "≇"
+    },
+    {
+        "name":  "\\notcontain",
+        "value":  "∌"
+    },
+    {
+        "name":  "\\notdivide",
+        "value":  "∤"
+    },
+    {
+        "name":  "\\notelement",
+        "value":  "∉"
+    },
+    {
+        "name":  "\\notge",
+        "value":  "≱"
+    },
+    {
+        "name":  "\\notgeq",
+        "value":  "≱"
+    },
+    {
+        "name":  "\\notgt",
+        "value":  "≯"
+    },
+    {
+        "name":  "\\notin",
+        "value":  "∉"
+    },
+    {
+        "name":  "\\notle",
+        "value":  "≰"
+    },
+    {
+        "name":  "\\notlt",
+        "value":  "≮"
+    },
+    {
+        "name":  "\\notni",
+        "value":  "∌"
+    },
+    {
+        "name":  "\\notparallel",
+        "value":  "∦"
+    },
+    {
+        "name":  "\\notsubset",
+        "value":  "⊄"
+    },
+    {
+        "name":  "\\notsubseteq",
+        "value":  "⊈"
+    },
+    {
+        "name":  "\\notsuperset",
+        "value":  "⊅"
+    },
+    {
+        "name":  "\\notsuperseteq",
+        "value":  "⊉"
+    },
+    {
+        "name":  "\\nparallel",
+        "value":  "∦"
+    },
+    {
+        "name":  "\\nprec",
+        "value":  "⊀"
+    },
+    {
+        "name":  "\\npreceq",
+        "value":  "⋠"
+    },
+    {
+        "name":  "\\nrightarrow",
+        "value":  "↛"
+    },
+    {
+        "name":  "\\nsim",
+        "value":  "≁"
+    },
+    {
+        "name":  "\\nsimeq",
+        "value":  "≄"
+    },
+    {
+        "name":  "\\nsqsubseteq",
+        "value":  "⋢"
+    },
+    {
+        "name":  "\\nsqsupseteq",
+        "value":  "⋣"
+    },
+    {
+        "name":  "\\nsub",
+        "value":  "⊄"
+    },
+    {
+        "name":  "\\nsubseteq",
+        "value":  "⊈"
+    },
+    {
+        "name":  "\\nsucc",
+        "value":  "⊁"
+    },
+    {
+        "name":  "\\nsucceq",
+        "value":  "⋡"
+    },
+    {
+        "name":  "\\nsup",
+        "value":  "⊅"
+    },
+    {
+        "name":  "\\nsupseteq",
+        "value":  "⊉"
+    },
+    {
+        "name":  "\\ntriangleleft",
+        "value":  "⋪"
+    },
+    {
+        "name":  "\\ntrianglelefteq",
+        "value":  "⋬"
+    },
+    {
+        "name":  "\\ntrianglerighteq",
+        "value":  "⋫"
+    },
+    {
+        "name":  "\\nu",
+        "value":  "ν"
+    },
+    {
+        "name":  "\\nvDash",
+        "value":  "⊭"
+    },
+    {
+        "name":  "\\nvdash",
+        "value":  "⊬"
+    },
+    {
+        "name":  "\\nwarrow",
+        "value":  "↖"
+    },
+    {
+        "name":  "\\o",
+        "value":  "ο"
+    },
+    {
+        "name":  "\\oast",
+        "value":  "⊛"
+    },
+    {
+        "name":  "\\ocirc",
+        "value":  "⊚"
+    },
+    {
+        "name":  "\\odash",
+        "value":  "⊝"
+    },
+    {
+        "name":  "\\odot",
+        "value":  "⊙"
+    },
+    {
+        "name":  "\\of",
+        "value":  "▒"
+    },
+    {
+        "name":  "\\oiiint",
+        "value":  "∰"
+    },
+    {
+        "name":  "\\oiint",
+        "value":  "∯"
+    },
+    {
+        "name":  "\\oint",
+        "value":  "∮"
+    },
+    {
+        "name":  "\\omega",
+        "value":  "ω"
+    },
+    {
+        "name":  "\\omicron",
+        "value":  "ο"
+    },
+    {
+        "name":  "\\ominus",
+        "value":  "⊖"
+    },
+    {
+        "name":  "\\open",
+        "value":  "├"
+    },
+    {
+        "name":  "\\oplus",
+        "value":  "⊕"
+    },
+    {
+        "name":  "\\or",
+        "value":  "∨"
+    },
+    {
+        "name":  "\\oslash",
+        "value":  "⊘"
+    },
+    {
+        "name":  "\\otimes",
+        "value":  "⊗"
+    },
+    {
+        "name":  "\\overbar",
+        "value":  "¯"
+    },
+    {
+        "name":  "\\overbrace",
+        "value":  "⏞"
+    },
+    {
+        "name":  "\\overbracket",
+        "value":  "⎴"
+    },
+    {
+        "name":  "\\overline",
+        "value":  "¯"
+    },
+    {
+        "name":  "\\overparen",
+        "value":  "⏜"
+    },
+    {
+        "name":  "\\overshell",
+        "value":  "⏠"
+    },
+    {
+        "name":  "\\owns",
+        "value":  "∋"
+    },
+    {
+        "name":  "\\parallel",
+        "value":  "∥"
+    },
+    {
+        "name":  "\\parallelogram",
+        "value":  "▱"
+    },
+    {
+        "name":  "\\partial",
+        "value":  "∂"
+    },
+    {
+        "name":  "\\perp",
+        "value":  "⊥"
+    },
+    {
+        "name":  "\\phantom",
+        "value":  "⟡"
+    },
+    {
+        "name":  "\\phi",
+        "value":  "ϕ"
+    },
+    {
+        "name":  "\\pi",
+        "value":  "π"
+    },
+    {
+        "name":  "\\pitchfork",
+        "value":  "⋔"
+    },
+    {
+        "name":  "\\planck",
+        "value":  "ℎ"
+    },
+    {
+        "name":  "\\pm",
+        "value":  "±"
+    },
+    {
+        "name":  "\\pmatrix",
+        "value":  "⒨"
+    },
+    {
+        "name":  "\\powerset",
+        "value":  "℘"
+    },
+    {
+        "name":  "\\pppprime",
+        "value":  "⁗"
+    },
+    {
+        "name":  "\\ppprime",
+        "value":  "‴"
+    },
+    {
+        "name":  "\\pprime",
+        "value":  "″"
+    },
+    {
+        "name":  "\\prec",
+        "value":  "≺"
+    },
+    {
+        "name":  "\\preceq",
+        "value":  "≼"
+    },
+    {
+        "name":  "\\precnsim",
+        "value":  "⋨"
+    },
+    {
+        "name":  "\\precsim",
+        "value":  "≾"
+    },
+    {
+        "name":  "\\prime",
+        "value":  "′"
+    },
+    {
+        "name":  "\\prob",
+        "value":  "ℙ"
+    },
+    {
+        "name":  "\\prod",
+        "value":  "∏"
+    },
+    {
+        "name":  "\\propto",
+        "value":  "∝"
+    },
+    {
+        "name":  "\\proves",
+        "value":  "⊢"
+    },
+    {
+        "name":  "\\psi",
+        "value":  "ψ"
+    },
+    {
+        "name":  "\\qdrt",
+        "value":  "∜"
+    },
+    {
+        "name":  "\\qed",
+        "value":  "∎"
+    },
+    {
+        "name":  "\\qprime",
+        "value":  "⁗"
+    },
+    {
+        "name":  "\\quadprime",
+        "value":  "⁗"
+    },
+    {
+        "name":  "\\quadratic",
+        "value":  "x=(-b±√(b^2-4ac))/2a"
+    },
+    {
+        "name":  "\\rad",
+        "value":  "㎭"
+    },
+    {
+        "name":  "\\rangle",
+        "value":  "〉"
+    },
+    {
+        "name":  "\\ratio",
+        "value":  "∶"
+    },
+    {
+        "name":  "\\ray",
+        "value":  "⃗"
+    },
+    {
+        "name":  "\\rbrace",
+        "value":  "}"
+    },
+    {
+        "name":  "\\rbrack",
+        "value":  "]"
+    },
+    {
+        "name":  "\\rceil",
+        "value":  "⌉"
+    },
+    {
+        "name":  "\\rddots",
+        "value":  "⋰"
+    },
+    {
+        "name":  "\\rdsh",
+        "value":  "↳"
+    },
+    {
+        "name":  "\\rect",
+        "value":  "▭"
+    },
+    {
+        "name":  "\\repeat",
+        "value":  "¯"
+    },
+    {
+        "name":  "\\repeating",
+        "value":  "¯"
+    },
+    {
+        "name":  "\\rfloor",
+        "value":  "⌋"
+    },
+    {
+        "name":  "\\rho",
+        "value":  "ρ"
+    },
+    {
+        "name":  "\\rhvec",
+        "value":  "⃑"
+    },
+    {
+        "name":  "\\right",
+        "value":  "┤"
+    },
+    {
+        "name":  "\\rightangle",
+        "value":  "∟"
+    },
+    {
+        "name":  "\\rightarrow",
+        "value":  "→"
+    },
+    {
+        "name":  "\\rightarrowtail",
+        "value":  "↣"
+    },
+    {
+        "name":  "\\rightharpoondown",
+        "value":  "⇁"
+    },
+    {
+        "name":  "\\rightharpoonup",
+        "value":  "⇀"
+    },
+    {
+        "name":  "\\rightleftarrows",
+        "value":  "⇄"
+    },
+    {
+        "name":  "\\rightleftharpoons",
+        "value":  "⇌"
+    },
+    {
+        "name":  "\\rightrightarrows",
+        "value":  "⇉"
+    },
+    {
+        "name":  "\\rightsquigarrow",
+        "value":  "⇝"
+    },
+    {
+        "name":  "\\rightthreetimes",
+        "value":  "⋌"
+    },
+    {
+        "name":  "\\rightwavearrow",
+        "value":  "↝"
+    },
+    {
+        "name":  "\\risingdotseq",
+        "value":  "≓"
+    },
+    {
+        "name":  "\\rmoust",
+        "value":  "⎱"
+    },
+    {
+        "name":  "\\root",
+        "value":  "⒭"
+    },
+    {
+        "name":  "\\rtimes",
+        "value":  "⋊"
+    },
+    {
+        "name":  "\\rtriangle",
+        "value":  "⊿"
+    },
+    {
+        "name":  "\\scriptA",
+        "value":  "𝒜"
+    },
+    {
+        "name":  "\\scriptB",
+        "value":  "ℬ"
+    },
+    {
+        "name":  "\\scriptC",
+        "value":  "𝒞"
+    },
+    {
+        "name":  "\\scriptD",
+        "value":  "𝒟"
+    },
+    {
+        "name":  "\\scriptE",
+        "value":  "ℰ"
+    },
+    {
+        "name":  "\\scriptF",
+        "value":  "ℱ"
+    },
+    {
+        "name":  "\\scriptG",
+        "value":  "𝒢"
+    },
+    {
+        "name":  "\\scriptH",
+        "value":  "ℋ"
+    },
+    {
+        "name":  "\\scriptI",
+        "value":  "ℐ"
+    },
+    {
+        "name":  "\\scriptJ",
+        "value":  "𝒥"
+    },
+    {
+        "name":  "\\scriptK",
+        "value":  "𝒦"
+    },
+    {
+        "name":  "\\scriptL",
+        "value":  "ℒ"
+    },
+    {
+        "name":  "\\scriptM",
+        "value":  "ℳ"
+    },
+    {
+        "name":  "\\scriptN",
+        "value":  "𝒩"
+    },
+    {
+        "name":  "\\scriptO",
+        "value":  "𝒪"
+    },
+    {
+        "name":  "\\scriptP",
+        "value":  "𝒫"
+    },
+    {
+        "name":  "\\scriptQ",
+        "value":  "𝒬"
+    },
+    {
+        "name":  "\\scriptR",
+        "value":  "ℛ"
+    },
+    {
+        "name":  "\\scriptS",
+        "value":  "𝒮"
+    },
+    {
+        "name":  "\\scriptT",
+        "value":  "𝒯"
+    },
+    {
+        "name":  "\\scriptU",
+        "value":  "𝒰"
+    },
+    {
+        "name":  "\\scriptV",
+        "value":  "𝒱"
+    },
+    {
+        "name":  "\\scriptW",
+        "value":  "𝒲"
+    },
+    {
+        "name":  "\\scriptX",
+        "value":  "𝒳"
+    },
+    {
+        "name":  "\\scriptY",
+        "value":  "𝒴"
+    },
+    {
+        "name":  "\\scriptZ",
+        "value":  "𝒵"
+    },
+    {
+        "name":  "\\scripta",
+        "value":  "𝒶"
+    },
+    {
+        "name":  "\\scriptb",
+        "value":  "𝒷"
+    },
+    {
+        "name":  "\\scriptc",
+        "value":  "𝒸"
+    },
+    {
+        "name":  "\\scriptd",
+        "value":  "𝒹"
+    },
+    {
+        "name":  "\\scripte",
+        "value":  "ℯ"
+    },
+    {
+        "name":  "\\scriptf",
+        "value":  "𝒻"
+    },
+    {
+        "name":  "\\scriptg",
+        "value":  "ℊ"
+    },
+    {
+        "name":  "\\scripth",
+        "value":  "𝒽"
+    },
+    {
+        "name":  "\\scripti",
+        "value":  "𝒾"
+    },
+    {
+        "name":  "\\scriptj",
+        "value":  "𝒿"
+    },
+    {
+        "name":  "\\scriptk",
+        "value":  "𝓀"
+    },
+    {
+        "name":  "\\scriptl",
+        "value":  "ℓ"
+    },
+    {
+        "name":  "\\scriptm",
+        "value":  "𝓂"
+    },
+    {
+        "name":  "\\scriptn",
+        "value":  "𝓃"
+    },
+    {
+        "name":  "\\scripto",
+        "value":  "ℴ"
+    },
+    {
+        "name":  "\\scriptp",
+        "value":  "𝓅"
+    },
+    {
+        "name":  "\\scriptq",
+        "value":  "𝓆"
+    },
+    {
+        "name":  "\\scriptr",
+        "value":  "𝓇"
+    },
+    {
+        "name":  "\\scripts",
+        "value":  "𝓈"
+    },
+    {
+        "name":  "\\scriptt",
+        "value":  "𝓉"
+    },
+    {
+        "name":  "\\scriptu",
+        "value":  "𝓊"
+    },
+    {
+        "name":  "\\scriptv",
+        "value":  "𝓋"
+    },
+    {
+        "name":  "\\scriptw",
+        "value":  "𝓌"
+    },
+    {
+        "name":  "\\scriptx",
+        "value":  "𝓍"
+    },
+    {
+        "name":  "\\scripty",
+        "value":  "𝓎"
+    },
+    {
+        "name":  "\\scriptz",
+        "value":  "𝓏"
+    },
+    {
+        "name":  "\\sdiv",
+        "value":  "⁄"
+    },
+    {
+        "name":  "\\sdivide",
+        "value":  "⁄"
+    },
+    {
+        "name":  "\\searrow",
+        "value":  "↘"
+    },
+    {
+        "name":  "\\seg",
+        "value":  "¯"
+    },
+    {
+        "name":  "\\setminus",
+        "value":  "∖"
+    },
+    {
+        "name":  "\\sigma",
+        "value":  "σ"
+    },
+    {
+        "name":  "\\sim",
+        "value":  "∼"
+    },
+    {
+        "name":  "\\simeq",
+        "value":  "≃"
+    },
+    {
+        "name":  "\\smash",
+        "value":  "⬍"
+    },
+    {
+        "name":  "\\smile",
+        "value":  "⌣"
+    },
+    {
+        "name":  "\\spadesuit",
+        "value":  "♠"
+    },
+    {
+        "name":  "\\sqcap",
+        "value":  "⊓"
+    },
+    {
+        "name":  "\\sqcup",
+        "value":  "⊔"
+    },
+    {
+        "name":  "\\sqrt",
+        "value":  "√"
+    },
+    {
+        "name":  "\\sqsubset",
+        "value":  "⊏"
+    },
+    {
+        "name":  "\\sqsubseteq",
+        "value":  "⊑"
+    },
+    {
+        "name":  "\\sqsuperseteq",
+        "value":  "⊒"
+    },
+    {
+        "name":  "\\sqsupset",
+        "value":  "⊐"
+    },
+    {
+        "name":  "\\sqsupseteq",
+        "value":  "⊒"
+    },
+    {
+        "name":  "\\star",
+        "value":  "⋆"
+    },
+    {
+        "name":  "\\stddev",
+        "value":  "σ"
+    },
+    {
+        "name":  "\\subset",
+        "value":  "⊂"
+    },
+    {
+        "name":  "\\subseteq",
+        "value":  "⊆"
+    },
+    {
+        "name":  "\\subsetneq",
+        "value":  "⊊"
+    },
+    {
+        "name":  "\\subsetnoteq",
+        "value":  "⊊"
+    },
+    {
+        "name":  "\\succ",
+        "value":  "≻"
+    },
+    {
+        "name":  "\\succeq",
+        "value":  "≽"
+    },
+    {
+        "name":  "\\succnsim",
+        "value":  "⋩"
+    },
+    {
+        "name":  "\\succsim",
+        "value":  "≿"
+    },
+    {
+        "name":  "\\sum",
+        "value":  "∑"
+    },
+    {
+        "name":  "\\superset",
+        "value":  "⊃"
+    },
+    {
+        "name":  "\\superseteq",
+        "value":  "⊇"
+    },
+    {
+        "name":  "\\supersetnoteq",
+        "value":  "⊋"
+    },
+    {
+        "name":  "\\supset",
+        "value":  "⊃"
+    },
+    {
+        "name":  "\\supseteq",
+        "value":  "⊇"
+    },
+    {
+        "name":  "\\supsetneq",
+        "value":  "⊋"
+    },
+    {
+        "name":  "\\supsetnoteq",
+        "value":  "⊋"
+    },
+    {
+        "name":  "\\swarrow",
+        "value":  "↙"
+    },
+    {
+        "name":  "\\tau",
+        "value":  "τ"
+    },
+    {
+        "name":  "\\tautology",
+        "value":  "⊤"
+    },
+    {
+        "name":  "\\therefore",
+        "value":  "∴"
+    },
+    {
+        "name":  "\\theta",
+        "value":  "θ"
+    },
+    {
+        "name":  "\\thicksp",
+        "value":  " "
+    },
+    {
+        "name":  "\\thinsp",
+        "value":  " "
+    },
+    {
+        "name":  "\\tilde",
+        "value":  "̃"
+    },
+    {
+        "name":  "\\times",
+        "value":  "×"
+    },
+    {
+        "name":  "\\to",
+        "value":  "→"
+    },
+    {
+        "name":  "\\top",
+        "value":  "⊤"
+    },
+    {
+        "name":  "\\tprime",
+        "value":  "‴"
+    },
+    {
+        "name":  "\\triangle",
+        "value":  "△"
+    },
+    {
+        "name":  "\\trianglelefteq",
+        "value":  "⊴"
+    },
+    {
+        "name":  "\\trianglerighteq",
+        "value":  "⊵"
+    },
+    {
+        "name":  "\\tripleint",
+        "value":  "∭"
+    },
+    {
+        "name":  "\\tripleprime",
+        "value":  "‴"
+    },
+    {
+        "name":  "\\true",
+        "value":  "⊨"
+    },
+    {
+        "name":  "\\turnedF",
+        "value":  "Ⅎ"
+    },
+    {
+        "name":  "\\turnediota",
+        "value":  "℩"
+    },
+    {
+        "name":  "\\tvec",
+        "value":  "⃡"
+    },
+    {
+        "name":  "\\twoheadleftarrow",
+        "value":  "↞"
+    },
+    {
+        "name":  "\\twoheadrightarrow",
+        "value":  "↠"
+    },
+    {
+        "name":  "\\ubar",
+        "value":  "̲"
+    },
+    {
+        "name":  "\\underbar",
+        "value":  "▁"
+    },
+    {
+        "name":  "\\underbrace",
+        "value":  "⏟"
+    },
+    {
+        "name":  "\\underbracket",
+        "value":  "⎵"
+    },
+    {
+        "name":  "\\underline",
+        "value":  "▱"
+    },
+    {
+        "name":  "\\underparen",
+        "value":  "⏝"
+    },
+    {
+        "name":  "\\union",
+        "value":  "∪"
+    },
+    {
+        "name":  "\\uparrow",
+        "value":  "↑"
+    },
+    {
+        "name":  "\\updownarrow",
+        "value":  "↕"
+    },
+    {
+        "name":  "\\upharpoonleft",
+        "value":  "↿"
+    },
+    {
+        "name":  "\\upharpoonright",
+        "value":  "↾"
+    },
+    {
+        "name":  "\\uplus",
+        "value":  "⊎"
+    },
+    {
+        "name":  "\\upsilon",
+        "value":  "υ"
+    },
+    {
+        "name":  "\\upuparrows",
+        "value":  "⇈"
+    },
+    {
+        "name":  "\\vDash",
+        "value":  "⊩"
+    },
+    {
+        "name":  "\\varepsilon",
+        "value":  "ε"
+    },
+    {
+        "name":  "\\varkappa",
+        "value":  "ϰ"
+    },
+    {
+        "name":  "\\varphi",
+        "value":  "φ"
+    },
+    {
+        "name":  "\\varpi",
+        "value":  "ϖ"
+    },
+    {
+        "name":  "\\varrho",
+        "value":  "ϱ"
+    },
+    {
+        "name":  "\\varsigma",
+        "value":  "ς"
+    },
+    {
+        "name":  "\\vartheta",
+        "value":  "ϑ"
+    },
+    {
+        "name":  "\\vartriangle",
+        "value":  "⊿"
+    },
+    {
+        "name":  "\\vartriangleleft",
+        "value":  "⊲"
+    },
+    {
+        "name":  "\\vartriangleright",
+        "value":  "⊳"
+    },
+    {
+        "name":  "\\vbar",
+        "value":  "│"
+    },
+    {
+        "name":  "\\vdash",
+        "value":  "⊢"
+    },
+    {
+        "name":  "\\vdots",
+        "value":  "⋮"
+    },
+    {
+        "name":  "\\vec",
+        "value":  "⃗"
+    },
+    {
+        "name":  "\\vee",
+        "value":  "∨"
+    },
+    {
+        "name":  "\\vert",
+        "value":  "|"
+    },
+    {
+        "name":  "\\vinculum",
+        "value":  "¯"
+    },
+    {
+        "name":  "\\vphantom",
+        "value":  "⇳"
+    },
+    {
+        "name":  "\\vthicksp",
+        "value":  " "
+    },
+    {
+        "name":  "\\wedge",
+        "value":  "∧"
+    },
+    {
+        "name":  "\\wp",
+        "value":  "℘"
+    },
+    {
+        "name":  "\\wr",
+        "value":  "≀"
+    },
+    {
+        "name":  "\\xi",
+        "value":  "ξ"
+    },
+    {
+        "name":  "\\xnor",
+        "value":  "⊙"
+    },
+    {
+        "name":  "\\xor",
+        "value":  "⊕"
+    },
+    {
+        "name":  "\\zeta",
+        "value":  "ζ"
+    },
+    {
+        "name":  "\\zwnj",
+        "value":  "‌"
+    },
+    {
+        "name":  "\\zwsp",
+        "value":  "​"
+    },
+    {
+        "name":  "~=",
+        "value":  "≅"
+    }
+]

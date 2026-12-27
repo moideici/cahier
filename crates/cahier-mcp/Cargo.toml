@@ -1,0 +1,32 @@
+[package]
+name = "cahier-mcp"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "cahier-mcp"
+path = "src/main.rs"
+required-features = ["server"]
+
+# Sans « server », il reste les opérations et le canal local : ce dont `cahier-app` a besoin.
+[features]
+default = ["server"]
+server = ["dep:rmcp", "dep:tokio", "dep:dirs", "dep:cahier-layout", "dep:png", "dep:image"]
+
+[dependencies]
+cahier-core.workspace = true
+cahier-math.workspace = true
+cahier-layout = { workspace = true, optional = true }
+serde_json.workspace = true
+rmcp = { workspace = true, optional = true }
+tokio = { workspace = true, optional = true }
+dirs = { workspace = true, optional = true }
+png = { workspace = true, optional = true }
+image = { workspace = true, optional = true }
+
+[dev-dependencies]
+cahier-core.workspace = true
