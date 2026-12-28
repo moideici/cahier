@@ -45,6 +45,7 @@ winit = "0.30"                                            # Apache-2.0
 wgpu = "29"                                               # MIT ou Apache-2.0
 pollster = "1.0"                                          # Apache-2.0 ou MIT
 arboard = "3"                                             # MIT ou Apache-2.0
+spellbook = "0.4"                                         # MPL-2.0 (correcteur sous Linux)
 rfd = "0.18"                                              # MIT
 winresource = "0.1.34"                                    # MIT (icône de l'exe, à la compilation)
 usvg = "0.51"                                             # Apache-2.0 ou MIT

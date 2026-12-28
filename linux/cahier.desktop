@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Cahier
+GenericName=Traitement de texte
+Comment=Traitement de texte pour les cours
+Exec=cahier %f
+Icon=cahier
+Terminal=false
+Categories=Office;WordProcessor;
+MimeType=application/x-cahier;application/vnd.openxmlformats-officedocument.wordprocessingml.document;
+StartupWMClass=cahier

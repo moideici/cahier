@@ -79,6 +79,13 @@ fn replay(
     Ok(())
 }
 
+/// Récents, récupération et réglages. Sous Linux, le dossier de données du MCP.
+#[cfg(not(windows))]
+fn state_dir() -> PathBuf {
+    cahier_mcp::live::data_dir()
+}
+
+#[cfg(windows)]
 fn state_dir() -> PathBuf {
     std::env::var_os("APPDATA")
         .or_else(|| std::env::var_os("HOME"))

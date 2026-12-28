@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-cahier">
+    <comment>Document Cahier</comment>
+    <!-- .dpr est aussi l'extension de Delphi : le poids départage. -->
+    <glob pattern="*.dpr" weight="60"/>
+    <icon name="application-x-cahier"/>
+  </mime-type>
+</mime-info>

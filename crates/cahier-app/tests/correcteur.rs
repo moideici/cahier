@@ -295,6 +295,31 @@ fn windows_speller_in_french() {
     );
 }
 
+/// Le vrai correcteur Hunspell ; sauté sans le dictionnaire français, sauf en intégration
+/// continue, qui doit l'avoir.
+#[cfg(not(windows))]
+#[test]
+fn hunspell_speller_in_french() {
+    if !std::path::Path::new("/usr/share/hunspell/fr_FR.dic").is_file() {
+        assert!(std::env::var_os("CI").is_none(), "hunspell-fr manque");
+        return;
+    }
+    let mut a = app(Some(cahier_app::proofing::hunspell::factory()));
+    typed(
+        &mut a,
+        "Aujourd’hui l’élève apprend la géométrie ; nous nous exerçons et le le triangle a \
+         peut-être une aire. L'ortografe est fausse 😀 mintenant, voir https://exemple.fr/zzqx.",
+    );
+    a.finish_checking();
+    let found = a.document_mistakes();
+    let words: Vec<&str> = found.iter().map(|m| m.word.as_str()).collect();
+    assert_eq!(words.len(), 3, "{words:?}");
+    assert_eq!(words[0], "le", "{words:?}");
+    assert!(found[0].repeated);
+    assert!(words[1].contains("ortografe"), "{words:?}");
+    assert_eq!(words[2], "mintenant");
+}
+
 /// Importation réelle depuis Word, à la demande : `cargo test --test correcteur -- --ignored`.
 #[cfg(windows)]
 #[test]

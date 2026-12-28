@@ -1,5 +1,5 @@
 //! Vérificateur externe : un programme à part qui apporte orthographe et grammaire. Cahier s'en
-//! sert s'il en trouve un (`cahier-verif.exe` à côté de lui, ou le chemin de `CAHIER_VERIF`), et
+//! sert s'il en trouve un (`cahier-verif` à côté de lui, ou le chemin de `CAHIER_VERIF`), et
 //! revient au correcteur du système s'il est absent, plante ou ne répond pas.
 //!
 //! Protocole : un objet JSON par ligne, sur l'entrée et la sortie standard. Le programme s'arrête
@@ -31,7 +31,11 @@ use serde_json::{Value, json};
 
 use super::speller::{Factory, Issue, Speller, resolve};
 
-pub const PROGRAM: &str = "cahier-verif.exe";
+pub const PROGRAM: &str = if cfg!(windows) {
+    "cahier-verif.exe"
+} else {
+    "cahier-verif"
+};
 pub const VARIABLE: &str = "CAHIER_VERIF";
 /// Au-delà, le programme est tenu pour bloqué.
 const TIMEOUT: Duration = Duration::from_secs(8);

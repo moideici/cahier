@@ -1,0 +1,38 @@
+name: Essais
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  essais:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paquets Linux
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libfontconfig1-dev libxkbcommon-dev hunspell-fr hunspell-en-us hunspell-it
+      - name: Correcteur français de Windows
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: Add-WindowsCapability -Online -Name 'Language.Basic~~~fr-FR~0.0.1.0'
+      - name: Essais
+        run: cargo test --workspace --no-fail-fast
+      - name: Paquet .deb
+        if: runner.os == 'Linux'
+        run: ./scripts/construire-deb.sh
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'Linux'
+        with:
+          name: cahier-deb
+          path: dist/*.deb

@@ -34,3 +34,7 @@ winresource.workspace = true
 # Le correcteur orthographique de Windows (ISpellChecker).
 [target.'cfg(windows)'.dependencies]
 windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Globalization", "Win32_System_Com", "Win32_System_DataExchange", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+
+# Le correcteur sous Linux : dictionnaires Hunspell du système.
+[target.'cfg(not(windows))'.dependencies]
+spellbook.workspace = true

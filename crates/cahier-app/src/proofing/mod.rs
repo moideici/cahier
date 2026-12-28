@@ -2,6 +2,8 @@
 //! automatique et saisie semi-automatique.
 
 pub mod external;
+#[cfg(not(windows))]
+pub mod hunspell;
 pub mod speller;
 pub mod table;
 #[cfg(windows)]
@@ -252,11 +254,13 @@ impl App {
         self.proofing.service = Some(Service::start(factory));
     }
 
-    /// Le vérificateur externe s'il y en a un, sinon le correcteur de Windows ; et les mots des
-    /// dictionnaires personnels de Word, lus seulement.
+    /// Le vérificateur externe s'il y en a un, sinon le correcteur du système (Windows, ou
+    /// Hunspell) ; et les mots des dictionnaires personnels de Word, lus seulement.
     pub fn start_system_spelling(&mut self) {
         #[cfg(windows)]
         self.start_spelling(external::factory(windows::factory()));
+        #[cfg(not(windows))]
+        self.start_spelling(external::factory(hunspell::factory()));
         if let Some(appdata) = std::env::var_os("APPDATA") {
             for path in word_dictionaries(Path::new(&appdata)) {
                 self.import_dictionary(&path);
@@ -270,7 +274,8 @@ impl App {
 
     /// Première ouverture : les entrées de correction automatique de Word.
     pub fn import_autocorrect_once(&mut self) {
-        if self.autocorrect.imported() == 0 {
+        // Word n'existe que sous Windows : ailleurs, ne rien tenter ni signaler.
+        if cfg!(windows) && self.autocorrect.imported() == 0 {
             self.autocorrect.import();
         }
     }

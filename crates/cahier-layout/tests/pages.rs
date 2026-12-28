@@ -108,8 +108,14 @@ fn caret_and_hit_agree() {
                     .hit(l.page, x, (l.top + l.bottom) / 2.0)
                     .expect("clic dans la ligne");
                 let found = out.caret(&hit).expect("curseur du clic");
+                // Au bord même d'une équation, un emplacement intérieur peut finir au même
+                // point (STIX) : le clic peut y entrer, seule l'abscisse doit alors concorder.
+                let on_edge = hit.math.is_some()
+                    && l.math
+                        .iter()
+                        .any(|m| (x - m.x).abs() <= 1.0 || (x - m.x - m.bx.width).abs() <= 1.0);
                 assert!(
-                    (found.x - x).abs() < 0.6 && (found.top - caret.top).abs() < 0.6,
+                    (found.x - x).abs() < 0.6 && (on_edge || (found.top - caret.top).abs() < 0.6),
                     "{offset} {x} {hit:?}"
                 );
                 checked += 1;
