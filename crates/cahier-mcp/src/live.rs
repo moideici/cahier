@@ -1,5 +1,5 @@
-//! Le canal local entre le serveur et une application ouverte : un tube nommé par processus,
-//! une requête JSON par connexion. Ni port ni réseau.
+//! Le canal local entre le serveur et une application ouverte : un tube nommé (Windows) ou une
+//! socket Unix (Linux) par processus, une requête JSON par connexion. Ni port ni réseau.
 //!
 //! L'application appelle [`serve`], reçoit des [`Job`] sur son fil d'événements et les confie à
 //! [`Session::handle`] : un lot s'applique donc toujours entre deux frappes.
@@ -20,16 +20,40 @@ use crate::{Error, Result, ops};
 pub fn data_dir() -> PathBuf {
     std::env::var_os("CAHIER_DATA_DIR")
         .map(PathBuf::from)
-        .or_else(|| std::env::var_os("LOCALAPPDATA").map(|d| PathBuf::from(d).join("Cahier")))
+        .or_else(user_data_dir)
         .unwrap_or_else(|| std::env::temp_dir().join("Cahier"))
+}
+
+#[cfg(windows)]
+fn user_data_dir() -> Option<PathBuf> {
+    std::env::var_os("LOCALAPPDATA").map(|d| PathBuf::from(d).join("Cahier"))
+}
+
+/// `$XDG_DATA_HOME/cahier`, sinon `~/.local/share/cahier`.
+#[cfg(not(windows))]
+fn user_data_dir() -> Option<PathBuf> {
+    std::env::var_os("XDG_DATA_HOME")
+        .map(PathBuf::from)
+        .filter(|d| d.is_absolute())
+        .or_else(|| std::env::var_os("HOME").map(|h| PathBuf::from(h).join(".local/share")))
+        .map(|d| d.join("cahier"))
 }
 
 fn apps_dir() -> PathBuf {
     data_dir().join("apps")
 }
 
+#[cfg(windows)]
 fn pipe_name(pid: u32) -> String {
     format!(r"\\.\pipe\cahier-mcp-{pid}")
+}
+
+#[cfg(not(windows))]
+fn pipe_name(pid: u32) -> String {
+    apps_dir()
+        .join(format!("{pid}.sock"))
+        .to_string_lossy()
+        .into_owned()
 }
 
 /// Une requête en attente sur le fil de l'application.
@@ -56,20 +80,13 @@ pub fn serve(deliver: impl Fn(Job) + Send + 'static) -> std::io::Result<()> {
     // Verrouillé tant que le processus vit : un marqueur libre est un reste à effacer.
     let marker = File::create(apps_dir().join(pid.to_string()))?;
     marker.try_lock().map_err(std::io::Error::other)?;
-    let name = pipe_name(pid);
-    let mut next = pipe::create(&name, true)?;
+    let mut listener = pipe::Listener::new(&pipe_name(pid))?;
     std::thread::Builder::new()
         .name("mcp".into())
         .spawn(move || {
             let _marker = marker;
-            loop {
-                let connected = pipe::connect(&next);
-                // L'instance suivante avant de répondre : aucun client ne trouve porte close.
-                let Ok(fresh) = pipe::create(&name, false) else {
-                    return;
-                };
-                let client = std::mem::replace(&mut next, fresh);
-                if connected.is_ok() {
+            while let Ok(client) = listener.accept() {
+                if let Some(client) = client {
                     let _ = answer(client, &deliver);
                 }
             }
@@ -77,9 +94,9 @@ pub fn serve(deliver: impl Fn(Job) + Send + 'static) -> std::io::Result<()> {
     Ok(())
 }
 
-fn answer(mut client: File, deliver: &impl Fn(Job)) -> std::io::Result<()> {
+fn answer(mut client: pipe::Stream, deliver: &impl Fn(Job)) -> std::io::Result<()> {
     let mut line = String::new();
-    BufReader::new(&client).read_line(&mut line)?;
+    BufReader::new(&mut client).read_line(&mut line)?;
     let request: Value = serde_json::from_str(&line)?;
     let (reply, wait) = mpsc::channel();
     let cancelled = Arc::new(Mutex::new(false));
@@ -96,7 +113,7 @@ fn answer(mut client: File, deliver: &impl Fn(Job)) -> std::io::Result<()> {
         })
     });
     client.write_all(format!("{response}\n").as_bytes())?;
-    client.sync_all()
+    pipe::finish(client)
 }
 
 /// Les tubes des applications en cours d'exécution.
@@ -114,6 +131,8 @@ pub fn apps() -> Vec<String> {
             out.push(pipe_name(pid));
         } else {
             let _ = fs::remove_file(entry.path());
+            #[cfg(not(windows))]
+            let _ = fs::remove_file(pipe_name(pid));
         }
     }
     out
@@ -305,7 +324,7 @@ mod pipe {
     const BUSY: i32 = 231;
 
     /// La sécurité par défaut ne laisse écrire que ce compte, les administrateurs et le système.
-    pub fn create(name: &str, first: bool) -> io::Result<File> {
+    fn create(name: &str, first: bool) -> io::Result<File> {
         let wide: Vec<u16> = std::ffi::OsStr::new(name)
             .encode_wide()
             .chain([0])
@@ -331,7 +350,7 @@ mod pipe {
         Ok(unsafe { File::from_raw_handle(handle) })
     }
 
-    pub fn connect(pipe: &File) -> io::Result<()> {
+    fn connect(pipe: &File) -> io::Result<()> {
         // SAFETY: poignée de tube ouverte, sans opération recouverte.
         if unsafe { ConnectNamedPipe(pipe.as_raw_handle(), std::ptr::null_mut()) } != 0 {
             return Ok(());
@@ -341,6 +360,36 @@ mod pipe {
             Some(ALREADY_CONNECTED) => Ok(()),
             _ => Err(e),
         }
+    }
+
+    pub type Stream = File;
+
+    pub struct Listener {
+        name: String,
+        next: File,
+    }
+
+    impl Listener {
+        pub fn new(name: &str) -> io::Result<Listener> {
+            Ok(Listener {
+                name: name.to_string(),
+                next: create(name, true)?,
+            })
+        }
+
+        /// `Ok(None)` : connexion manquée, on continue d'écouter.
+        pub fn accept(&mut self) -> io::Result<Option<File>> {
+            let connected = connect(&self.next);
+            // L'instance suivante avant de répondre : aucun client ne trouve porte close.
+            let fresh = create(&self.name, false)?;
+            let client = std::mem::replace(&mut self.next, fresh);
+            Ok(connected.is_ok().then_some(client))
+        }
+    }
+
+    /// Ne ferme qu'une fois la réponse lue.
+    pub fn finish(client: File) -> io::Result<()> {
+        client.sync_all()
     }
 
     pub fn open(name: &str) -> io::Result<File> {
@@ -365,19 +414,50 @@ mod pipe {
 
 #[cfg(not(windows))]
 mod pipe {
-    use std::fs::File;
+    use std::fs;
     use std::io;
+    use std::os::unix::fs::PermissionsExt;
+    use std::os::unix::net::{UnixListener, UnixStream};
+    use std::path::Path;
+    use std::time::Duration;
 
-    fn none() -> io::Error {
-        io::Error::other("pas de canal local sur ce système")
+    pub type Stream = UnixStream;
+
+    pub struct Listener(UnixListener);
+
+    impl Listener {
+        pub fn new(name: &str) -> io::Result<Listener> {
+            let path = Path::new(name);
+            // Seul ce compte entre dans le dossier, donc seul lui atteint la socket.
+            if let Some(dir) = path.parent() {
+                fs::set_permissions(dir, fs::Permissions::from_mode(0o700))?;
+            }
+            // Un reste d'un ancien processus du même numéro.
+            let _ = fs::remove_file(path);
+            Ok(Listener(UnixListener::bind(path)?))
+        }
+
+        /// `Ok(None)` : connexion manquée, on continue d'écouter.
+        pub fn accept(&mut self) -> io::Result<Option<UnixStream>> {
+            match self.0.accept() {
+                Ok((client, _)) => {
+                    // Un client muet ne bloque pas les suivants.
+                    client.set_read_timeout(Some(Duration::from_secs(5)))?;
+                    Ok(Some(client))
+                }
+                Err(_) => {
+                    std::thread::sleep(Duration::from_millis(100));
+                    Ok(None)
+                }
+            }
+        }
     }
-    pub fn create(_: &str, _: bool) -> io::Result<File> {
-        Err(none())
+
+    pub fn finish(_: UnixStream) -> io::Result<()> {
+        Ok(())
     }
-    pub fn connect(_: &File) -> io::Result<()> {
-        Err(none())
-    }
-    pub fn open(_: &str) -> io::Result<File> {
-        Err(none())
+
+    pub fn open(name: &str) -> io::Result<UnixStream> {
+        UnixStream::connect(name)
     }
 }

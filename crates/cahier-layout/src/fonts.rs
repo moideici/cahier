@@ -15,7 +15,16 @@ pub const FILES: [&[u8]; 11] = [
     include_bytes!("../assets/fonts/SpaceGrotesk-Bold.ttf"),
 ];
 
-/// Contexte Parley : polices de Windows (lues sur place) et polices embarquées.
+/// Aux mêmes dimensions que Cambria (OFL 1.1) : les titres gardent leur mise en page là où
+/// Cambria manque.
+const CALADEA: [&[u8]; 4] = [
+    include_bytes!("../assets/fonts/Caladea-Regular.ttf"),
+    include_bytes!("../assets/fonts/Caladea-Italic.ttf"),
+    include_bytes!("../assets/fonts/Caladea-Bold.ttf"),
+    include_bytes!("../assets/fonts/Caladea-BoldItalic.ttf"),
+];
+
+/// Contexte Parley : polices du système (lues sur place) et polices embarquées.
 pub fn context() -> parley::FontContext {
     let mut cx = parley::FontContext::new();
     for data in FILES {
@@ -25,7 +34,25 @@ pub fn context() -> parley::FontContext {
         );
     }
     office_fonts(&mut cx);
+    replace_cambria(&mut cx);
     cx
+}
+
+fn replace_cambria(cx: &mut parley::FontContext) {
+    use cahier_core::charter::HEADING;
+    if cx.collection.family_id(HEADING).is_some() {
+        return;
+    }
+    let as_heading = parley::fontique::FontInfoOverride {
+        family_name: Some(HEADING),
+        ..Default::default()
+    };
+    for data in CALADEA {
+        cx.collection.register_fonts(
+            vello_cpu::peniko::Blob::new(std::sync::Arc::new(data)),
+            Some(as_heading.clone()),
+        );
+    }
 }
 
 /// Polices qu'Office télécharge à la demande (Aptos…) : Windows ne les déclare pas. Lues sur

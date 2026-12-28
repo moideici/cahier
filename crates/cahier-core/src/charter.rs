@@ -21,7 +21,7 @@ pub const PAPER: &str = "#FFFFFF";
 
 pub const SANS: &str = "IBM Plex Sans";
 /// Titres : la police que son Word affiche. Lue dans Windows, jamais copiée ; si elle manque,
-/// la mise en page se replie sur [`SANS`], embarquée.
+/// Caladea, embarquée et aux mêmes dimensions, prend sa place.
 pub const HEADING: &str = "Cambria";
 pub const MONO: &str = "IBM Plex Mono";
 pub const MATH: &str = "Cambria Math";
