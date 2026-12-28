@@ -640,6 +640,7 @@ impl ApplicationHandler<live::Job> for Shell {
                 self.send(el, &InputEvent::ContextMenu { x, y });
             }
             WindowEvent::DroppedFile(path) => {
+                #[cfg_attr(not(windows), allow(unused_mut))]
                 let (mut x, mut y) = self.pointer;
                 #[cfg(windows)]
                 if let Some(v) = &self.view

@@ -50,7 +50,7 @@ fn replace_cambria(cx: &mut parley::FontContext) {
     for data in CALADEA {
         cx.collection.register_fonts(
             vello_cpu::peniko::Blob::new(std::sync::Arc::new(data)),
-            Some(as_heading.clone()),
+            Some(as_heading),
         );
     }
 }
