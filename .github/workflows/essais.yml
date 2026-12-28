@@ -22,6 +22,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y libfontconfig1-dev libxkbcommon-dev hunspell-fr hunspell-en-us hunspell-it
+      - name: Correcteur français de Windows
+        if: runner.os == 'Windows'
+        shell: powershell
+        run: Add-WindowsCapability -Online -Name 'Language.Basic~~~fr-FR~0.0.1.0'
       - name: Essais
         run: cargo test --workspace --no-fail-fast
       - name: Paquet .deb
